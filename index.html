@@ -181,19 +181,6 @@ details p{font-size:13px;color:#d9c3cf;margin-top:8px;line-height:1.5}
   </div>
 </header>
 
-<section class="black" id="black">
-  <div class="bk-k">Black Boneca de Cílios</div>
-  <h2>A Black começa em</h2>
-  <div class="cd" id="cd">
-    <div><b id="cd-d">00</b><span>dias</span></div>
-    <div><b id="cd-h">00</b><span>horas</span></div>
-    <div><b id="cd-m">00</b><span>min</span></div>
-    <div><b id="cd-s">00</b><span>seg</span></div>
-  </div>
-  <p id="bk-txt">Condições especiais nos cursos Lash Pro, Lash Lifting + Brow Lamination e Design de sobrancelhas, só para quem estiver no grupo VIP.</p>
-  <a class="bk-btn" href="https://chat.whatsapp.com/KJGP97eagEf60qVljW9bM2?s=cl&amp;p=i&amp;iam=2">Quero entrar no grupo VIP</a>
-</section>
-
 <div class="cards">
   <div class="hero-card" id="hc">
     <div class="track" id="track"><img src="img/alunas.jpg" alt="Rebeca com alunas formadas"><img src="img/turma1.jpg" alt="Rebeca com alunas formadas"><img src="img/turma2.jpg" alt="Rebeca com alunas formadas" loading="lazy"><img src="img/turma3.jpg" alt="Rebeca com alunas formadas" loading="lazy"><img src="img/turma4.jpg" alt="Rebeca com alunas formadas" loading="lazy"><img src="img/turma5.jpg" alt="Rebeca com alunas formadas" loading="lazy"><img src="img/turma6.jpg" alt="Rebeca com alunas formadas" loading="lazy"></div>
@@ -386,23 +373,6 @@ document.getElementById('more').addEventListener('click',function(){
     if(part===1){part=2;v.src='img/historia2.mp4';var p=v.play();if(p&&p.catch)p.catch(function(){});}
     else{part=1;v.src='img/historia1.mp4';w.classList.remove('playing');v.controls=false;}
   });
-})();
-</script>
-<script>
-(function(){
-  var alvo=new Date('2026-11-20T00:00:00-03:00').getTime();
-  function z(n){return (n<10?'0':'')+n;}
-  function t(){
-    var d=alvo-Date.now();
-    if(d<=0){document.querySelector('#black h2').textContent='A Black começou!';document.getElementById('cd').style.display='none';document.querySelector('.bk-btn').textContent='Quero aproveitar a Black';return;}
-    var s=Math.floor(d/1000);
-    document.getElementById('cd-d').textContent=z(Math.floor(s/86400));
-    document.getElementById('cd-h').textContent=z(Math.floor(s%86400/3600));
-    document.getElementById('cd-m').textContent=z(Math.floor(s%3600/60));
-    document.getElementById('cd-s').textContent=z(s%60);
-    setTimeout(t,1000);
-  }
-  t();
 })();
 </script>
 </body>
