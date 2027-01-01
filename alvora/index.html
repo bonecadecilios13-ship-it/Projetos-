@@ -6,7 +6,7 @@
 <script>if(!/(\/|\.html)$/.test(location.pathname))location.replace(location.pathname+"/"+location.search+location.hash)</script>
 <meta name="description" content="Produtos de limpeza entregues na sua casa. Escolha, pague no Pix e receba.">
 <meta property="og:title" content="Alvora"><meta property="og:description" content="Todos os produtos de limpeza na sua casa"><meta property="og:type" content="website"><meta property="og:url" content="https://boneca-de-cilios.vercel.app/alvora/"><meta property="og:image" content="https://boneca-de-cilios.vercel.app/alvora/fotos/capa-link.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<title>Alvora</title>
+<title>Alvora | Produtos de limpeza na sua casa</title>
 <meta name="claude:search" content="Loja de pedidos de produtos de limpeza com entrega em condomínio. A cliente busca ou filtra os produtos, escolhe o tamanho, informa endereço e dia de entrega, paga no Pix e envia o pedido pelo WhatsApp. Verde-escuro com dourado, com fotos das garrafas na abertura. Também: catálogo, carrinho, delivery.">
 <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -23,9 +23,19 @@ button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
 .btn:disabled{opacity:.5}[hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 /* respiro entre preço e quantidade */
-.p>div{min-width:0}.p .t{gap:8px 18px;padding:9px 0;flex-wrap:wrap}.p .st{margin-left:auto;gap:2px}.p .st button{width:36px;height:36px;font-size:20px;position:relative}.p .st button::after{content:"";position:absolute;inset:-5px}.p .st output{min-width:24px}
+.p>div{min-width:0}.p .t{gap:8px 12px;padding:9px 0;flex-wrap:wrap}.p .st{margin-left:auto;gap:2px}.p .st button{width:36px;height:36px;font-size:20px;position:relative}.p .st button::after{content:"";position:absolute;inset:-5px}.p .st output{min-width:24px}
 @media(max-width:520px){.p.cf{grid-template-columns:96px minmax(0,1fr)!important}.p.cf .ft{width:96px;height:116px}}
 @media(max-width:380px){.p.cf{grid-template-columns:82px minmax(0,1fr)!important}.p.cf .ft{width:82px;height:100px}}
+.inf{max-width:720px;margin:0 auto;padding:20px 16px 8px}.inf h2{font-size:42px;margin:14px 0 6px}.inf h3{font:700 19px/1.3 Jost,sans-serif;margin:26px 0 6px}.inf p,.inf ul{margin:0 0 12px}.inf li{margin:6px 0}.inf a,.cui a,.ace a{color:var(--forte);font-weight:700}.inf .dt{color:var(--mut);font-size:15px}
+.inf details{border-bottom:1px solid var(--lin);padding:4px 0}.inf summary{font-weight:700;min-height:48px;display:flex;align-items:center;cursor:pointer}.inf summary::after{content:"+";margin-left:auto;padding-left:14px;font-size:24px}.inf details[open] summary::after{content:"−"}
+.hp{border:2px solid var(--lin);border-radius:16px;padding:14px;margin:14px 0}.hp pre{white-space:pre-wrap;font:15px/1.5 Jost,sans-serif;margin:8px 0 12px}
+.ace{display:flex;gap:12px;align-items:flex-start;font-weight:400;margin:20px 0 0}.ace input{width:24px!important;min-height:24px!important;height:24px;flex:none;margin:1px 0 0;accent-color:#0f3d3a}
+.pags{display:grid;gap:10px}.pags button{min-height:60px;text-align:left;padding:10px 16px;border-radius:14px;border:2px solid var(--lin);background:var(--card);font-weight:700}.pags small{display:block;font-weight:400;color:var(--mut)}.pags [aria-pressed=true]{border-color:var(--forte);background:var(--soft)}
+.p .st .bc{width:auto;height:44px;min-width:92px;padding:0 12px;border-radius:12px;font:700 17px/1 Jost,sans-serif;background:#0f7a4d;color:#fff}.p .st .bc:hover{background:#0b6540}
+.bar{box-shadow:0 -6px 20px rgba(6,26,24,.16)}.bar.tem{background:#0f3d3a;color:#fff;border-color:#0f3d3a}.bar.tem small{color:#d5dfdc}.bar .btn{font-size:18px;min-height:56px}header .btn{font-size:20px;min-height:58px;padding-inline:34px}
+#fim{background:#0f7a4d;color:#fff;font-size:19px;min-height:58px}.avs{margin:0;padding:12px 16px;color:#12302e;font-size:16px}
+.rod{background:#0f3d3a;color:#fff;margin-top:36px;padding:32px 0 28px}.rod .g{display:grid;gap:26px}.rod h3{font:700 17px Jost,sans-serif;color:#d9c08a;margin:0 0 6px}.rod a{color:#fff;display:flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#d9c08a}.rod p{margin:0 0 8px}.rod .fim{border-top:1px solid #2f5a57;margin-top:24px;padding-top:16px;font-size:15px;color:#d5dfdc}
+@media(min-width:760px){.rod .g{grid-template-columns:1.2fr 1fr 1fr}}
 </style>
 </head>
 <body>
@@ -97,24 +107,78 @@ label{display:block;font-weight:700;margin:14px 0 6px}
 <label for="cond">Condomínio</label><input id="cond">
 <label for="casa">Casa, ou bloco e apartamento</label><input id="casa">
 <label for="obs">Observação (opcional)</label><textarea id="obs" rows="2" placeholder="Ex.: deixar na portaria"></textarea>
-<p class="err" id="err" role="alert"></p><button class="btn" style="width:100%">Ir para o Pix</button></form></section>
+<div id="pgx" hidden><h3>Como quer pagar</h3><div class="pags" id="pags"><button type="button" data-pg="pix" aria-pressed="true">Pix<small>QR Code ou código para copiar</small></button><button type="button" data-pg="cartao" aria-pressed="false">Cartão<small>Pelo Mercado Pago</small></button></div></div>
+<label class="ace" for="ace"><input type="checkbox" id="ace"><span>Li e aceito os <a href="#termos">termos</a>, as regras de <a href="#trocas">troca e devolução</a> e a <a href="#privacidade">política de privacidade</a>.</span></label>
+<p class="err" id="err" role="alert"></p><button class="btn" id="fim" style="width:100%">Ir para o pagamento</button></form></section>
 
-<section id="pix" class="est" hidden><h2>Pague no Pix</h2><div class="so to" style="border:0"><span>Total</span><span id="pv"></span></div>
-<div id="qr"></div><div id="cod"></div>
+<section id="pix" class="est" hidden><h2 id="pt">Pague no Pix</h2><div class="so to" style="border:0"><span>Total</span><span id="pv"></span></div>
+<p class="av" id="pgst" hidden></p><div id="qr"></div><div id="cod"></div>
 <div class="ac"><button class="btn az" id="cp" type="button">Copiar código Pix</button><a class="btn" id="zap" target="_blank" rel="noopener">Já paguei, enviar pedido no WhatsApp</a></div>
 <p class="av">O pedido só chega ao Júlio quando você envia a mensagem no WhatsApp. Mande junto o comprovante do Pix. Ele separa os produtos depois que o pagamento cai.</p>
 <h3>Resumo do pedido</h3><div id="msg"></div>
-<div class="ac"><button class="btn li" id="cm" type="button">Copiar resumo</button><button class="btn li" id="edita" type="button">Alterar pedido</button><button class="btn li" id="novo" type="button">Fazer novo pedido</button></div><p class="cui" id="num"></p></section>
+<div class="ac"><button class="btn li" id="cm" type="button">Copiar resumo</button><a class="btn li" id="pgde" hidden>Tentar pagar de novo</a><button class="btn li" id="edita" type="button">Alterar pedido</button><button class="btn li" id="novo" type="button">Fazer novo pedido</button></div><p class="cui" id="num"></p></section>
 
-<dialog id="zoom"><img id="zi" alt=""><button class="btn" id="zf" type="button">Fechar</button></dialog>
-<div class="bar" id="bar"><div class="w"><div><small id="bq">Carrinho vazio</small><b id="bt">R$ 0,00</b></div><button class="btn" id="ir" type="button" disabled>Ver pedido</button></div></div>
+<section class="inf" id="quem-somos" hidden><button class="btn li" type="button" data-loja>Voltar aos produtos</button><h2>Quem somos</h2><p>A Alvora é uma loja de produtos de limpeza com entrega na porta de casa. Quem cuida dos pedidos e das entregas é o Júlio César, o mesmo da JC Frutas, que já atende clientes em condomínios.</p>
+<p>A loja foi criada por Rebeca Lourenço e Júlio César.</p>
+<h3>De onde vêm os produtos</h3><p>A Alvora revende os produtos na embalagem original, com o rótulo de quem fabrica. A maior parte é da RC Produtos de Limpeza. Também vendemos outras marcas, sempre com o rótulo delas.</p>
+<h3>Quem vende</h3><p id="emp1"></p><p><a href="https://wa.me/5511959904249?text=Ol%C3%A1%2C%20J%C3%BAlio!%20Tenho%20uma%20d%C3%BAvida%20sobre%20a%20Alvora." target="_blank" rel="noopener">Tirar dúvida no WhatsApp</a></p></section>
+<section class="inf" id="entrega" hidden><button class="btn li" type="button" data-loja>Voltar aos produtos</button><h2>Entrega e pagamento</h2><p class=dt>Atualizado em 1º de janeiro de 2027.</p><h3>Onde entregamos</h3><p>Entregamos em condomínios, principalmente em Alphaville. Se você mora em outra região, confirme pelo WhatsApp antes de pagar.</p>
+<h3>Quanto custa</h3><p>A taxa de entrega é de <b class="tx"></b> por pedido. Ela aparece separada, antes de você pagar.</p>
+<h3>Quando chega</h3><p>Você escolhe o dia ao fechar o pedido. Para receber no dia seguinte, peça e pague até as 20h. Se algum produto faltar ou a entrega atrasar, o Júlio avisa pelo WhatsApp e você escolhe entre esperar, trocar o produto ou receber o dinheiro de volta.</p>
+<h3>Ao receber</h3><p>Confira os produtos na hora. Se um frasco estiver vazando, aberto ou trocado, não precisa aceitar. Tire uma foto e avise pelo WhatsApp.</p>
+<h3>Como pagar</h3><p>O pagamento é feito antes da entrega, no Pix. Confira no aplicativo do banco se o nome de quem recebe é Júlio César.<span class="cc" hidden> Também aceitamos cartão pelo Mercado Pago. Os dados do cartão são digitados na página do Mercado Pago e não passam pela Alvora.</span></p></section>
+<section class="inf" id="trocas" hidden><button class="btn li" type="button" data-loja>Voltar aos produtos</button><h2>Trocas, devoluções e cancelamento</h2><p class=dt>Atualizado em 1º de janeiro de 2027.</p><h3>Desistiu da compra</h3><p>Você pode desistir em até <b>7 dias corridos depois de receber</b>, sem explicar o motivo. Esse direito está no artigo 49 do Código de Defesa do Consumidor. Devolvemos tudo o que você pagou, incluindo a taxa de entrega, e buscamos o produto sem custo para você.</p>
+<p>Por segurança, guarde o produto bem fechado e na embalagem original até a retirada.</p>
+<h3>Ainda não recebeu</h3><p>Pode cancelar a qualquer momento antes da entrega. Devolvemos o valor inteiro.</p>
+<h3>Veio com defeito, vazando ou errado</h3><p>Avise assim que perceber, de preferência com uma foto. O prazo por lei é de 30 dias para produtos de consumo, como os de limpeza, e de 90 dias para produtos duráveis, como vassouras e baldes. Se o defeito só aparecer com o uso, o prazo começa quando ele aparecer. Trocamos o produto ou devolvemos o dinheiro.</p>
+<h3>Como pedir</h3><p>Mande o número do pedido pelo WhatsApp. Confirmamos que recebemos sua mensagem e respondemos em até 5 dias.</p><p><a href="https://wa.me/5511959904249?text=Ol%C3%A1%2C%20J%C3%BAlio!%20Quero%20cancelar%20ou%20devolver%20um%20pedido%20da%20Alvora.%20N%C3%BAmero%20do%20pedido%3A%20" target="_blank" rel="noopener">Pedir cancelamento ou devolução no WhatsApp</a></p>
+<h3>Como o dinheiro volta</h3><p>A devolução é feita pela mesma forma de pagamento. No Pix, o valor volta para a conta que pagou. No cartão, pedimos o estorno, e a data em que ele aparece na fatura depende do banco.</p></section>
+<section class="inf" id="termos" hidden><button class="btn li" type="button" data-loja>Voltar aos produtos</button><h2>Termos de uso e responsabilidade</h2><p class=dt>Atualizado em 1º de janeiro de 2027.</p><p>Ao fazer um pedido, você concorda com estes termos. Eles não tiram nenhum direito garantido pelo Código de Defesa do Consumidor.</p>
+<h3>1. Quem pode comprar</h3><p>Pessoas com 18 anos ou mais. Informe nome, telefone e endereço corretos, para a entrega chegar.</p>
+<h3>2. Pedido</h3><p>O pedido só chega ao Júlio quando você envia a mensagem no WhatsApp. Ele é confirmado depois que o pagamento é conferido. Antes de pagar, você vê o resumo e pode corrigir o que quiser.</p>
+<h3>3. Preço e estoque</h3><p>Vale o preço mostrado quando você fecha o pedido. Se um produto pago estiver em falta, você escolhe entre esperar, trocar por outro ou receber o dinheiro de volta.</p>
+<h3>4. Fotos</h3><p>Algumas imagens são ilustrativas. Cor, tampa e rótulo podem ser diferentes do produto entregue. O que vale é o nome, o tamanho e o rótulo da embalagem original. Se o produto não for o que você esperava, pode devolver.</p>
+<h3>5. Uso seguro</h3><ul><li>Leia o rótulo antes de usar e siga as instruções de quem fabrica.</li><li><b>Nunca misture produtos de limpeza.</b> Cloro ou água sanitária com ácidos, vinagre, álcool ou amoníaco soltam gases tóxicos.</li><li>Use luvas e deixe o ambiente ventilado.</li><li>Guarde longe de crianças e animais, na embalagem original. Nunca passe o produto para garrafa de bebida.</li></ul>
+<h3>6. Nossa responsabilidade</h3><p>A Alvora responde pela venda, pela entrega e pelos problemas dos produtos que vende, como manda o Código de Defesa do Consumidor. A fórmula, o rótulo e a regularização de cada produto são feitos pelo fabricante indicado na embalagem.</p>
+<h3>7. Em caso de acidente</h3><p>Ligue para o Disque-Intoxicação, <a href="tel:08007226001">0800 722 6001</a>, e tenha o rótulo em mãos. Em emergência, ligue <a href="tel:192">192</a> (SAMU). Não provoque vômito.</p>
+<h3>8. Reclamações</h3><p>Fale primeiro com a gente, que queremos resolver. Você também pode procurar o Procon ou o site consumidor.gov.br. Vale a lei brasileira, e você pode entrar com ação na cidade onde mora.</p></section>
+<section class="inf" id="privacidade" hidden><button class="btn li" type="button" data-loja>Voltar aos produtos</button><h2>Política de privacidade</h2><p class=dt>Atualizado em 1º de janeiro de 2027.</p><p>Aqui explicamos quais dados usamos e por quê, de acordo com a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). O responsável pelos dados é o Júlio César, da Alvora.</p>
+<h3>Quais dados usamos</h3><ul><li><b>Para entregar:</b> nome, WhatsApp, condomínio, casa ou apartamento e a observação que você escrever.</li><li><b>Do pedido:</b> produtos, valor, dia de entrega e comprovante de pagamento.</li><li><b>Técnicos:</b> seu endereço de internet (IP) e o tipo de aparelho, registrados pelos serviços que mantêm o site no ar.</li></ul>
+<p>Não pedimos CPF nem dados de cartão.</p>
+<h3>Para que usamos</h3><p>Para preparar, entregar e cobrar o pedido, responder você e cumprir a lei. Não vendemos seus dados e só mandamos promoções se você pedir.</p>
+<h3>Onde eles ficam</h3><p>O site não tem cadastro. Seu carrinho, seu endereço e seus últimos pedidos ficam guardados <b>neste aparelho</b>, para você não digitar de novo. O Júlio recebe os dados quando você envia o pedido no WhatsApp.</p><p><button class="btn li" type="button" id="apaga">Apagar meus dados deste aparelho</button></p>
+<h3>Com quem dividimos</h3><p>Só com os serviços que fazem a compra funcionar: o WhatsApp, o banco que recebe o Pix, a hospedagem do site (Vercel), os serviços que carregam as letras e o QR Code (Google Fonts e Cloudflare)<span class="cc" hidden> e o Mercado Pago, quando você paga no cartão</span>. Alguns guardam dados fora do Brasil. Também podemos entregar dados se a lei ou a Justiça mandar.</p>
+<h3>Cookies</h3><p>A Alvora não usa cookies de propaganda nem de rastreamento.</p>
+<h3>Por quanto tempo</h3><p>Guardamos os dados do pedido enquanto forem necessários para a entrega, para trocas e para as obrigações da lei. Depois, apagamos.</p>
+<h3>Seus direitos</h3><p>Você pode pedir para ver, corrigir, levar ou apagar seus dados, saber com quem foram divididos e reclamar na Autoridade Nacional de Proteção de Dados (ANPD).</p><p><a href="https://wa.me/5511959904249?text=Ol%C3%A1%2C%20J%C3%BAlio!%20Quero%20falar%20sobre%20os%20meus%20dados%20pessoais%20na%20Alvora." target="_blank" rel="noopener">Falar sobre meus dados no WhatsApp</a></p>
+<h3>Mudanças</h3><p>Se esta política mudar, trocamos a data no começo da página.</p></section>
+<section class="inf" id="duvidas" hidden><button class="btn li" type="button" data-loja>Voltar aos produtos</button><h2>Dúvidas frequentes</h2><details><summary>Como faço um pedido?</summary><p>Escolha os produtos, toque em Finalizar compra, marque o dia da entrega, preencha o endereço e pague. Depois, envie o pedido pelo WhatsApp.</p></details>
+<details><summary>Preciso criar conta?</summary><p>Não. Seu endereço fica guardado no aparelho para a próxima compra.</p></details>
+<details><summary>Como sei que o pagamento caiu?</summary><p>O Júlio confere e responde no WhatsApp.</p></details>
+<details><summary>Errei o pedido. E agora?</summary><p>Antes de pagar, toque em Alterar pedido. Se já pagou, avise pelo WhatsApp com o número do pedido.</p></details>
+<details><summary>Posso devolver?</summary><p>Sim, em até 7 dias corridos depois de receber. <a href="#trocas">Veja como</a>.</p></details>
+<details><summary>Os produtos são originais?</summary><p>Sim. Chegam na embalagem do fabricante, com o rótulo dele.</p></details><p style="margin-top:20px"><a href="https://wa.me/5511959904249?text=Ol%C3%A1%2C%20J%C3%BAlio!%20Tenho%20uma%20d%C3%BAvida%20sobre%20a%20Alvora." target="_blank" rel="noopener">Tirar dúvida no WhatsApp</a></p></section>
+<section class="inf" id="pedidos" hidden><button class="btn li" type="button" data-loja>Voltar aos produtos</button><h2>Meus pedidos</h2><p class="dt">Ficam guardados só neste aparelho.</p><div id="hist"></div></section>
+<footer class="rod" id="rod"><div class="w"><div class="g"><div><h3>Alvora</h3><p>Todos os produtos de limpeza na sua casa</p><p id="emp2"></p></div>
+<nav aria-label="Ajuda"><h3>Ajuda</h3><a href="#pedidos">Meus pedidos</a><a href="#duvidas">Dúvidas frequentes</a><a href="#entrega">Entrega e pagamento</a><a href="#trocas">Trocas, devoluções e cancelamento</a><a href="https://wa.me/5511959904249" target="_blank" rel="noopener">WhatsApp (11) 95990-4249</a></nav>
+<nav aria-label="Sobre a loja"><h3>Sobre a loja</h3><a href="#quem-somos">Quem somos</a><a href="#termos">Termos de uso e responsabilidade</a><a href="#privacidade">Política de privacidade</a></nav></div>
+<div class="fim"><p>Pagamento antecipado no Pix<span class="cc" hidden> ou no cartão, pelo Mercado Pago</span>.</p><p>© 2027 Alvora. Loja criada por Rebeca Lourenço e Júlio César.</p></div></div></footer>
+<dialog id="zoom"><img id="zi" alt=""><p class="avs" id="za" hidden></p><button class="btn" id="zf" type="button">Fechar</button></dialog>
+<div class="bar" id="bar"><div class="w"><div><small id="bq">Carrinho vazio</small><b id="bt">R$ 0,00</b></div><button class="btn" id="ir" type="button" disabled>Finalizar compra</button></div></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
 <script>
 {
 /* ===== CONFIGURAÇÃO: mude aqui ===== */
 const CFG={taxa:20, dias:[0,1,2,3,4,5,6], corte:20, /* dias: 0=dom 1=seg 2=ter 3=qua 4=qui 5=sex 6=sáb; corte: hora limite na véspera */
- pixChave:"26553166811",pixNome:"JULIO CESAR",pixCidade:"SAO PAULO",zap:"5511959904249"};
+ pixChave:"26553166811",pixNome:"JULIO CESAR",pixCidade:"SAO PAULO",zap:"5511959904249",
+ /* quem vende: preencha para aparecer em Quem somos e no rodapé */
+ empresa:{nome:"",doc:"",endereco:"",email:""},
+ /* cartão pelo Mercado Pago: liga sozinho quando a chave é colocada na Vercel */
+ api:"/api/alvora-pagar"};
+const AV={cloro:"Contém cloro. Nunca misture com ácido, vinagre, álcool, amoníaco ou outros produtos de limpeza: solta gás tóxico. Use luvas.",acido:"Produto ácido. Nunca misture com cloro ou água sanitária: solta gás tóxico. Use luvas e proteja os olhos.",soda:"Muito corrosiva: queima a pele e os olhos. Use luvas e óculos. Coloque a soda aos poucos na água, nunca a água na soda.",fogo:"Inflamável. Use longe do fogo e do fogão aceso."};
+const AVP={"agua-sanitaria":"cloro","agua-sanitaria-perfumada":"cloro","cloro-gel":"cloro","cloro-liquido":"cloro",porcelanatech:"acido","soda-em-escamas":"soda","alcool-70-em-gel":"fogo","alcool-perfumado":"fogo"};
+const INF=["quem-somos","entrega","trocas","termos","privacidade","duvidas","pedidos"];let CART="";
 /* foto: coloque o caminho do arquivo em "f" do produto. esg:1 marca como esgotado */
 const P=[
 {"id":"agua-sanitaria","n":"Água sanitária","c":"Banheiro","d":"galao","k":"#7fb0bf","t":[["2 L",7.9],["5 L",16.9]],"f":"fotos/agua-sanitaria.jpg"},
@@ -215,34 +279,37 @@ balde:`<path d="M14 40q24-46 48 0" fill="none" stroke="#0f3d3a" stroke-width="4"
 tapete:`<rect x="6" y="26" width="64" height="50" rx="8" fill="${c}"/><path d="M14 38h48M14 51h48M14 64h48" stroke="#fff" stroke-width="5" stroke-dasharray="3 6" stroke-linecap="round"/>`
 })[t]};
 
-let S={c:{},d:{},dia:"",v:"loja",ped:null},cat="Todos";
+let S={c:{},d:{},dia:"",v:"loja",ped:null,h:[],pg:"pix"},cat="Todos";
 const K="jclimpeza1";
 const salva=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
 const sub=()=>Object.entries(S.c).reduce((a,[k,q])=>a+IT[k].v*q,0),qtd=()=>Object.values(S.c).reduce((a,q)=>a+q,0);
 const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
-const passo=k=>`<div class="st" data-k="${k}">${IT[k].p.esg||IT[k].p.em?`<b>${IT[k].p.em?"Em breve":"Esgotado"}</b>`:`<button type="button" class="me" data-d="-1" aria-label="Tirar um ${E(IT[k].p.n)} ${E(IT[k].n)}">−</button><output>${S.c[k]||0}</output><button type="button" data-d="1" aria-label="Adicionar um ${E(IT[k].p.n)} ${E(IT[k].n)}">+</button>`}</div>`;
+const passo=k=>`<div class="st" data-k="${k}">${IT[k].p.esg||IT[k].p.em?`<b>${IT[k].p.em?"Em breve":"Esgotado"}</b>`:!S.c[k]&&S.v!=="pedido"?`<button type="button" class="bc" data-d="1" aria-label="Comprar ${E(IT[k].p.n)} ${E(IT[k].n)}">Comprar</button>`:`<button type="button" class="me" data-d="-1" aria-label="Tirar um ${E(IT[k].p.n)} ${E(IT[k].n)}">−</button><output>${S.c[k]||0}</output><button type="button" data-d="1" aria-label="Adicionar um ${E(IT[k].p.n)} ${E(IT[k].n)}">+</button>`}</div>`;
 function lista(){const q=norm($("busca").value.trim());let h="";
  CATS.forEach(c=>{if(cat!=="Todos"&&cat!==c&&!q)return;const ps=P.filter(p=>p.c===c&&norm(p.n+" "+(p.r||"")+" "+c).includes(q));if(!ps.length)return;
  h+=`<h2>${c}</h2><div class="gr">`+ps.map(p=>`<article class="p${p.f?" cf":""}${p.t.some((_,i)=>S.c[p.id+"_"+i])?" on":""}">${p.f?`<button type="button" class="ft" data-z="${p.id}" aria-label="Ampliar foto: ${E(p.n)}"><img src="${E(p.f)}" alt="" loading="lazy"></button>`:`<div class="ft"><svg viewBox="0 0 76 94" aria-hidden="true">${des(p.d,p.k)}</svg></div>`}<div><h3>${E(p.n)}</h3>${p.r?`<span class="rl">${E(p.r)}</span>`:""}${p.t.map(([n,v],i)=>`<div class="t"><div><small>${E(n)}</small>${p.em?"":`<b>${R(v)}</b>`}</div>${passo(p.id+"_"+i)}</div>`).join("")}</div></article>`).join("")+"</div>"});
  $("lista").innerHTML=h||"<h2>Nada encontrado</h2><p>Tente outro nome, ou peça pelo WhatsApp do Júlio.</p>"}
 function cats(){$("cats").innerHTML=["Todos",...CATS].map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cat}">${c}</button>`).join("")}
-function barra(){const n=qtd();$("bq").textContent=n?n+(n>1?" itens":" item")+", sem a entrega":"Carrinho vazio";$("bt").textContent=R(sub());$("ir").disabled=!n}
+function barra(){const n=qtd();$("bq").textContent=n?n+(n>1?" itens":" item")+", sem a entrega":"Carrinho vazio";$("bt").textContent=R(sub());$("ir").disabled=!n;$("bar").classList.toggle("tem",!!n)}
 function datas(){const o=[],a=new Date();for(let i=1;o.length<6&&i<30;i++){const d=new Date(a.getFullYear(),a.getMonth(),a.getDate()+i);if(!CFG.dias.includes(d.getDay()))continue;if(a<new Date(d.getFullYear(),d.getMonth(),d.getDate()-1,CFG.corte))o.push(d)}return o.map(d=>SEM[d.getDay()]+", "+String(d.getDate()).padStart(2,"0")+"/"+String(d.getMonth()+1).padStart(2,"0"))}
 function carrinho(){$("itens").innerHTML=Object.keys(S.c).map(k=>`<div class="it"><div><b>${E(IT[k].p.n)}</b><small>${IT[k].p.r?E(IT[k].p.r)+", ":""}${E(IT[k].n)}, ${R(IT[k].v)}</small></div>${passo(k)}</div>`).join("");
  $("soma").innerHTML=`<div class="so"><span>Produtos</span><span>${R(sub())}</span></div><div class="so"><span>Entrega</span><span>${R(CFG.taxa)}</span></div><div class="so to"><span>Total</span><span>${R(sub()+CFG.taxa)}</span></div>`;
  const ds=datas();if(!ds.includes(S.dia))S.dia="";$("dias").innerHTML=ds.map(d=>`<button type="button" data-dia="${d}" aria-pressed="${d===S.dia}">${d}</button>`).join("")}
-function ver(v,rola=true){S.v=v;for(const i of["loja","pedido","pix"])$(i).hidden=i!==v;$("topo").hidden=$("como").hidden=v!=="loja";$("bar").hidden=v!=="loja";
- if(v==="loja")lista();if(v==="pedido")carrinho();if(v==="pix")mostraPix();barra();salva();if(rola)scrollTo(0,0)}
+function ver(v,rola=true){S.v=v;if(!INF.includes(v)&&location.hash)try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}for(const i of["loja","pedido","pix",...INF])$(i).hidden=i!==v;$("topo").hidden=$("como").hidden=v!=="loja";$("bar").hidden=v!=="loja";
+ if(v==="loja")lista();if(v==="pedido")carrinho();if(v==="pix")mostraPix();if(v==="pedidos")hist();barra();salva();if(rola)scrollTo(0,0)}
 const tlv=(i,v)=>i+String(v.length).padStart(2,"0")+v;
 function pix(valor,id){let s=tlv("00","01")+tlv("26",tlv("00","br.gov.bcb.pix")+tlv("01",CFG.pixChave))+tlv("52","0000")+tlv("53","986")+tlv("54",valor.toFixed(2))+tlv("58","BR")+tlv("59",CFG.pixNome)+tlv("60",CFG.pixCidade)+tlv("62",tlv("05",id))+"6304";
  let c=65535;for(const ch of s){c^=ch.charCodeAt()<<8;for(let i=0;i<8;i++)c=(c&32768?(c<<1)^4129:c<<1)&65535}return s+c.toString(16).toUpperCase().padStart(4,"0")}
-function mostraPix(){const p=S.ped,cod=pix(p.total,p.id);$("pv").textContent=R(p.total);$("cod").textContent=cod;$("msg").textContent=p.txt;
+function hist(){$("hist").innerHTML=S.h.length?S.h.map((p,i)=>`<div class="hp"><b>${E(p.id)}</b><div class="so"><span>${E(new Date(p.em).toLocaleDateString("pt-BR"))}</span><b>${R(p.total)}</b></div><details><summary>Ver pedido</summary><pre>${E(p.txt)}</pre></details><button class="btn li" type="button" data-rep="${i}" style="width:100%;margin-top:12px">Comprar de novo</button></div>`).join(""):"<p>Você ainda não fez pedido neste aparelho.</p>"}
+function mostraPix(){const p=S.ped,cod=pix(p.total,p.id),cc=p.pg==="cartao",st=p.st||"";$("pt").textContent=cc?(st==="ok"?"Pagamento enviado":st==="pend"?"Pagamento em análise":"Pagamento não concluído"):"Pague no Pix";
+ $("pgst").hidden=!cc;$("pgst").textContent=st==="ok"?"Falta um passo: envie o pedido no WhatsApp. O Júlio confere o pagamento no Mercado Pago e separa os produtos.":st==="pend"?"O Mercado Pago ainda está analisando. Envie o pedido no WhatsApp, que o Júlio avisa quando for aprovado.":"O pagamento no cartão não foi concluído. Tente de novo ou toque em Alterar pedido para pagar no Pix.";
+ $("cod").hidden=$("cp").hidden=cc;$("pgde").hidden=!cc||st==="ok"||st==="pend";$("pgde").href=p.url||"#";$("zap").hidden=cc&&!$("pgde").hidden;document.querySelector("#pix>.ac+.av").hidden=cc;$("pv").textContent=R(p.total);$("cod").textContent=cod;$("msg").textContent=p.txt;
  $("zap").href="https://wa.me/"+CFG.zap+"?text="+encodeURIComponent(p.txt);
- if(window.qrcode){const q=qrcode(0,"M");q.addData(cod);q.make();$("qr").innerHTML=q.createSvgTag({cellSize:4,margin:4,scalable:true});$("qr").hidden=false}else $("qr").hidden=true}
+ if(window.qrcode&&!cc){const q=qrcode(0,"M");q.addData(cod);q.make();$("qr").innerHTML=q.createSvgTag({cellSize:4,margin:4,scalable:true});$("qr").hidden=false}else $("qr").hidden=true}
 function muda(e){const b=e.target.closest("[data-d]");if(!b)return;const k=b.parentNode.dataset.k,n=Math.max(0,(S.c[k]||0)+ +b.dataset.d);if(n)S.c[k]=n;else delete S.c[k];salva();barra();
  if(S.v==="pedido"){if(!qtd())return ver("loja");carrinho();const x=document.querySelector(`#itens [data-k="${k}"] [data-d="${b.dataset.d}"]`);x&&x.focus()}
- else{b.parentNode.querySelector("output").textContent=n;const a=b.closest(".p");a.classList.toggle("on",[...a.querySelectorAll("output")].some(o=>+o.textContent))}}
-$("itens").onclick=muda;$("lista").onclick=e=>{const z=e.target.closest("[data-z]");if(!z)return muda(e);const p=P.find(x=>x.id===z.dataset.z);$("zi").src=p.f;$("zi").alt=p.n;$("zoom").showModal()};$("zf").onclick=()=>$("zoom").close();$("zoom").onclick=e=>{if(e.target===$("zoom"))$("zoom").close()};
+ else{const a=b.closest(".p"),st=b.parentNode,tm=document.createElement("template");tm.innerHTML=passo(k);const nv=tm.content.firstChild;st.replaceWith(nv);(nv.querySelector(`[data-d="${b.dataset.d}"]`)||nv.querySelector("button")).focus({preventScroll:true});a.classList.toggle("on",!!a.querySelector("output"))}}
+$("itens").onclick=muda;$("lista").onclick=e=>{const z=e.target.closest("[data-z]");if(!z)return muda(e);const p=P.find(x=>x.id===z.dataset.z);$("zi").src=p.f;$("zi").alt=p.n;$("za").hidden=!AVP[p.id];$("za").textContent=AV[AVP[p.id]]||"";$("zoom").showModal()};$("zf").onclick=()=>$("zoom").close();$("zoom").onclick=e=>{if(e.target===$("zoom"))$("zoom").close()};
 $("busca").oninput=lista;
 $("cats").onclick=e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;$("busca").value="";document.querySelectorAll("#cats button").forEach(x=>x.setAttribute("aria-pressed",x===b));lista();$("loja").scrollIntoView()};
 $("comprar").onclick=()=>$("loja").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});$("ir").onclick=()=>ver("pedido");$("volta").onclick=()=>ver("loja");$("edita").onclick=()=>ver("pedido");
@@ -250,18 +317,32 @@ $("dias").onclick=e=>{const b=e.target.closest("button");if(!b)return;S.dia=b.da
 const campos=["nome","fone","cond","casa","obs"];
 campos.forEach(i=>$(i).oninput=()=>{S.d[i]=$(i).value;salva()});
 $("f").onsubmit=e=>{e.preventDefault();const d=S.d,g=i=>(d[i]||"").trim();const ok=datas().includes(S.dia);
- const er=!ok?["dias","Escolha o dia da entrega."]:!g("nome")?["nome","Escreva seu nome."]:g("fone").replace(/\D/g,"").length<10?["fone","Escreva seu WhatsApp com DDD."]:!g("cond")?["cond","Escreva o nome do condomínio."]:!g("casa")?["casa","Escreva a casa, ou bloco e apartamento."]:null;
+ const er=!ok?["dias","Escolha o dia da entrega."]:!g("nome")?["nome","Escreva seu nome."]:g("fone").replace(/\D/g,"").length<10?["fone","Escreva seu WhatsApp com DDD."]:!g("cond")?["cond","Escreva o nome do condomínio."]:!g("casa")?["casa","Escreva a casa, ou bloco e apartamento."]:!$("ace").checked?["ace","Marque que você leu e aceita os termos."]:null;
  $("err").textContent=er?er[1]:"";if(er){if(er[0]==="dias"){carrinho();$("dias").scrollIntoView({block:"center"})}else $(er[0]).focus();return}
  const id="LIMP"+Math.random().toString(36).slice(2,7).toUpperCase().padEnd(5,"0"),total=Math.round((sub()+CFG.taxa)*100)/100;
- const txt=`Olá, Júlio! Pedido ${id} da Alvora\n\n`+Object.entries(S.c).map(([k,q])=>`${q}x ${IT[k].p.n}${IT[k].p.r?" / "+IT[k].p.r:""} (${IT[k].n}): ${R(IT[k].v*q)}`).join("\n")+`\n\nProdutos: ${R(sub())}\nEntrega: ${R(CFG.taxa)}\nTotal no Pix: ${R(total)}\n\nEntrega: ${S.dia}\nNome: ${g("nome")}\nWhatsApp: ${g("fone")}\nCondomínio: ${g("cond")}\nCasa/apto: ${g("casa")}`+(g("obs")?`\nObs.: ${g("obs")}`:"")+"\n\nVou enviar o comprovante aqui.";
- S.ped={id,total,txt,em:Date.now()};ver("pix")};
+ const cc=CART&&S.pg==="cartao";const txt=`Olá, Júlio! Pedido ${id} da Alvora\n\n`+Object.entries(S.c).map(([k,q])=>`${q}x ${IT[k].p.n}${IT[k].p.r?" / "+IT[k].p.r:""} (${IT[k].n}): ${R(IT[k].v*q)}`).join("\n")+`\n\nProdutos: ${R(sub())}\nEntrega: ${R(CFG.taxa)}\nTotal: ${R(total)}\nPagamento: ${cc?"cartão (Mercado Pago)":"Pix"}\n\nEntrega: ${S.dia}\nNome: ${g("nome")}\nWhatsApp: ${g("fone")}\nCondomínio: ${g("cond")}\nCasa/apto: ${g("casa")}`+(g("obs")?`\nObs.: ${g("obs")}`:"")+(cc?"":"\n\nVou enviar o comprovante aqui.");
+ S.ped={id,total,txt,em:Date.now(),pg:cc?"cartao":"pix",c:{...S.c}};S.h=[S.ped,...S.h.filter(p=>p.id!==id)].slice(0,10);salva();if(!cc)return ver("pix");
+ const b=$("fim"),o=b.textContent;b.disabled=true;b.textContent="Abrindo o Mercado Pago";
+ fetch(CFG.api,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id,itens:S.c})}).then(r=>r.json()).then(r=>{if(!/^https:\/\/([a-z0-9-]+\.)*mercadopago\.com(\.br)?\//.test(r.url||""))throw 0;S.ped.url=r.url;S.v="pix";salva();location.href=r.url}).catch(()=>{S.h=S.h.filter(p=>p.id!==id);salva();$("err").textContent="Não deu para abrir o cartão agora. Tente de novo ou pague no Pix."}).finally(()=>{b.disabled=false;b.textContent=o})};
+$("pags").onclick=e=>{const b=e.target.closest("button");if(!b)return;S.pg=b.dataset.pg;salva();pgs()};
+function pgs(){$("pgx").hidden=!CART;if(!CART)S.pg="pix";document.querySelectorAll("#pags button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.pg===S.pg));document.querySelectorAll(".cc").forEach(x=>x.hidden=!CART)}
+if(/^https?:$/.test(location.protocol)&&!/claude/.test(location.hostname))fetch(CFG.api).then(r=>r.ok?r.json():{}).then(r=>{if(r.ativo){CART="mp";pgs()}}).catch(()=>{});
+document.querySelectorAll("[data-loja]").forEach(b=>b.onclick=()=>ver(volta==="pedido"&&qtd()?"pedido":"loja"));let volta="loja";
+document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.id==="pgde")return;const h=a.getAttribute("href").slice(1);if(INF.includes(h)){e.preventDefault();if(!INF.includes(S.v))volta=S.v;document.querySelectorAll("[data-loja]").forEach(b=>b.textContent=volta==="pedido"?"Voltar ao pedido":"Voltar aos produtos");ver(h);try{history.pushState(null,"","#"+h)}catch(x){}}});
+addEventListener("popstate",()=>{const h=location.hash.slice(1);if(INF.includes(h))ver(h);else if(INF.includes(S.v))ver(volta)});
+$("hist").onclick=e=>{const b=e.target.closest("[data-rep]");if(!b)return;S.c=Object.fromEntries(Object.entries(S.h[b.dataset.rep].c||{}).filter(([k])=>IT[k]&&!IT[k].p.esg&&!IT[k].p.em));S.ped=null;ver(qtd()?"pedido":"loja")};
+$("apaga").onclick=e=>{try{localStorage.removeItem(K)}catch(x){}S={c:{},d:{},dia:"",v:S.v,ped:null,h:[],pg:"pix"};campos.forEach(i=>$(i).value="");$("ace").checked=false;barra();e.target.textContent="Dados apagados"};
+{const m=CFG.empresa,l=[m.nome||"Responsável: Júlio César",m.doc,m.endereco,m.email].filter(Boolean).map(E);$("emp1").innerHTML=l.join("<br>")+"<br>WhatsApp: (11) 95990-4249";$("emp2").innerHTML=l.join("<br>")}
+document.querySelectorAll(".tx").forEach(x=>x.textContent=R(CFG.taxa));
 const copia=(b,t)=>{const o=b.textContent;navigator.clipboard.writeText(t).then(()=>b.textContent="Copiado",()=>b.textContent="Segure o texto para copiar").finally(()=>setTimeout(()=>b.textContent=o,2500))};
 $("cp").onclick=e=>copia(e.target,$("cod").textContent);$("cm").onclick=e=>copia(e.target,S.ped.txt);
 $("novo").onclick=()=>{S.c={};S.ped=null;S.dia="";ver("loja")};
 $("taxaTxt").textContent=R(CFG.taxa);$("num").textContent="WhatsApp do Júlio: (11) 95990-4249";
 function inicia(h){let s=h&&h.c?h:null;if(!s)try{s=JSON.parse(localStorage.getItem(K))}catch(e){}
  if(s&&s.c)S={...S,...s,c:Object.fromEntries(Object.entries(s.c).filter(([k])=>IT[k]&&!IT[k].p.esg&&!IT[k].p.em))};
- campos.forEach(i=>$(i).value=S.d[i]||"");if(S.v==="pix"&&!(S.ped&&Date.now()-S.ped.em<72e5))S.v="loja";if(S.v==="pedido"&&!qtd())S.v="loja";cats();ver(S.v,false)}
+ campos.forEach(i=>$(i).value=S.d[i]||"");if(S.v==="pix"&&!(S.ped&&Date.now()-S.ped.em<72e5))S.v="loja";if(S.v==="pedido"&&!qtd())S.v="loja";if(!Array.isArray(S.h))S.h=[];if(INF.includes(S.v))S.v="loja";
+ const q=new URLSearchParams(location.search),st=q.get("pg");if(st&&S.ped&&q.get("id")===S.ped.id){S.ped.st=["ok","pend"].includes(st)?st:"erro";S.v="pix"}if(st)try{history.replaceState(null,"",location.pathname)}catch(e){}
+ const hs=location.hash.slice(1);cats();pgs();ver(INF.includes(hs)?hs:S.v,false)}
 const hot=window.claude?.hot;hot?.snapshot?.(()=>S);inicia(hot?.data);hot?.ready?.(d=>d&&d.c&&inicia(d));
 }
 </script>

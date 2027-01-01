@@ -1,0 +1,477 @@
+{
+"taxa": 20,
+"precos": {
+"agua-sanitaria_0": {
+"n": "Água sanitária (2 L)",
+"v": 7.9
+},
+"agua-sanitaria_1": {
+"n": "Água sanitária (5 L)",
+"v": 16.9
+},
+"agua-sanitaria-perfumada_0": {
+"n": "Água sanitária perfumada (2 L)",
+"v": 11.9
+},
+"agua-sanitaria-perfumada_1": {
+"n": "Água sanitária perfumada (5 L)",
+"v": 20.9
+},
+"alcool-70-em-gel_0": {
+"n": "Álcool 70% em gel (5 L)",
+"v": 67.9
+},
+"alcool-perfumado_0": {
+"n": "Álcool perfumado (2 L)",
+"v": 11.9
+},
+"alcool-perfumado_1": {
+"n": "Álcool perfumado (5 L)",
+"v": 20.9
+},
+"amaciante-orquidea_0": {
+"n": "Amaciante Orquídea (2 L)",
+"v": 12.9
+},
+"amaciante-orquidea_1": {
+"n": "Amaciante Orquídea (5 L)",
+"v": 23.9
+},
+"amaciante-brisa_0": {
+"n": "Amaciante Brisa (2 L)",
+"v": 12.9
+},
+"amaciante-brisa_1": {
+"n": "Amaciante Brisa (5 L)",
+"v": 23.9
+},
+"amaciante-sonho-bom_0": {
+"n": "Amaciante Sonho Bom (2 L)",
+"v": 12.9
+},
+"amaciante-sonho-bom_1": {
+"n": "Amaciante Sonho Bom (5 L)",
+"v": 23.9
+},
+"amaciante-petalas_0": {
+"n": "Amaciante Pétalas (2 L)",
+"v": 12.9
+},
+"amaciante-petalas_1": {
+"n": "Amaciante Pétalas (5 L)",
+"v": 23.9
+},
+"avarex-black_0": {
+"n": "Avarex Black (1 kg)",
+"v": 32.9
+},
+"avarex-roupas-brancas_0": {
+"n": "Avarex roupas brancas (2 L)",
+"v": 14.9
+},
+"avarex-roupas-brancas_1": {
+"n": "Avarex roupas brancas (5 L)",
+"v": 25.9
+},
+"avarex-roupas-coloridas_0": {
+"n": "Avarex roupas coloridas (2 L)",
+"v": 14.9
+},
+"avarex-roupas-coloridas_1": {
+"n": "Avarex roupas coloridas (5 L)",
+"v": 23.9
+},
+"base-creolina-1-20_0": {
+"n": "Base Creolina 1/20 (1 L)",
+"v": 52.9
+},
+"bicarbonato_0": {
+"n": "Bicarbonato (1 kg)",
+"v": 25.9
+},
+"borrifador_0": {
+"n": "Borrifador (500 mL)",
+"v": 10.9
+},
+"borrifador-bolinha_0": {
+"n": "Borrifador bolinha (350 mL)",
+"v": 7.9
+},
+"cheirinho-rc_0": {
+"n": "Cheirinho RC (500 mL sem borrifador)",
+"v": 15.9
+},
+"cheirinho-rc_1": {
+"n": "Cheirinho RC (500 mL com borrifador)",
+"v": 19.9
+},
+"cheirinho-rc_2": {
+"n": "Cheirinho RC (2 L)",
+"v": 44.9
+},
+"cheirinho-rc_3": {
+"n": "Cheirinho RC (5 L)",
+"v": 119.9
+},
+"cheirinho-sampa-clean_0": {
+"n": "Cheirinho Sampa Clean (unidade)",
+"v": 17.9
+},
+"cloro-gel_0": {
+"n": "Cloro gel (2 L)",
+"v": 19.9
+},
+"cloro-gel_1": {
+"n": "Cloro gel (5 L)",
+"v": 36.9
+},
+"cloro-liquido_0": {
+"n": "Cloro líquido (2 L)",
+"v": 17.9
+},
+"cloro-liquido_1": {
+"n": "Cloro líquido (5 L)",
+"v": 30.9
+},
+"desinfetante_0": {
+"n": "Desinfetante (2 L)",
+"v": 7.9
+},
+"desinfetante_1": {
+"n": "Desinfetante (5 L)",
+"v": 16.9
+},
+"detergente-neutro_0": {
+"n": "Detergente Neutro (2 L)",
+"v": 13.9
+},
+"detergente-neutro_1": {
+"n": "Detergente Neutro (5 L)",
+"v": 25.9
+},
+"detergente-maca_0": {
+"n": "Detergente Maçã (2 L)",
+"v": 13.9
+},
+"detergente-maca_1": {
+"n": "Detergente Maçã (5 L)",
+"v": 25.9
+},
+"detergente-clear_0": {
+"n": "Detergente Clear (2 L)",
+"v": 13.9
+},
+"difusor-de-palitos-fyora_0": {
+"n": "Difusor de palitos Fyora (unidade)",
+"v": 30.9
+},
+"glicerina_0": {
+"n": "Glicerina (500 mL)",
+"v": 14.9
+},
+"home-spray-fyora_0": {
+"n": "Home Spray Fyora (unidade)",
+"v": 25.9
+},
+"imunizelar_0": {
+"n": "Imunizelar (1 L)",
+"v": 25.9
+},
+"lava-chassi_0": {
+"n": "Lava Chassi (2 L)",
+"v": 19.9
+},
+"lava-chassi_1": {
+"n": "Lava Chassi (5 L)",
+"v": 36.9
+},
+"lavanda-gel_0": {
+"n": "Lavanda Gel (2 L)",
+"v": 20.9
+},
+"lavanda-gel_1": {
+"n": "Lavanda Gel (5 L)",
+"v": 37.9
+},
+"limpa-carpete_0": {
+"n": "Limpa Carpete (2 L)",
+"v": 14.9
+},
+"limpa-carpete_1": {
+"n": "Limpa Carpete (5 L)",
+"v": 26.9
+},
+"limpa-pedra_0": {
+"n": "Limpa Pedra (2 L)",
+"v": 19.9
+},
+"limpa-pedra_1": {
+"n": "Limpa Pedra (5 L)",
+"v": 36.9
+},
+"limpa-vidro_0": {
+"n": "Limpa Vidro (1 L)",
+"v": 15.9
+},
+"limpa-vidro_1": {
+"n": "Limpa Vidro (5 L)",
+"v": 33.9
+},
+"limpador-perfumado-base-1-25_0": {
+"n": "Limpador perfumado base 1/25 (1 L)",
+"v": 33.9
+},
+"lustra-movel_0": {
+"n": "Lustra Móvel (500 mL)",
+"v": 11.9
+},
+"maridao_0": {
+"n": "Maridão (2 L)",
+"v": 14.9
+},
+"maridao_1": {
+"n": "Maridão (5 L)",
+"v": 25.9
+},
+"multiuso_0": {
+"n": "Multiuso (2 L)",
+"v": 14.9
+},
+"multiuso_1": {
+"n": "Multiuso (5 L)",
+"v": 28.9
+},
+"oleo-fyora-tipo-coala_0": {
+"n": "Óleo Fyora tipo Coala (unidade)",
+"v": 10.9
+},
+"optimos-limpa-piso_0": {
+"n": "Optimos Limpa Piso (2 L)",
+"v": 14.9
+},
+"optimos-limpa-piso_1": {
+"n": "Optimos Limpa Piso (5 L)",
+"v": 25.9
+},
+"pasta-de-brilho-no-saquinho_0": {
+"n": "Pasta de brilho no saquinho (500 g)",
+"v": 9.9
+},
+"pasta-de-brilho-no-potinho_0": {
+"n": "Pasta de brilho no potinho (500 g)",
+"v": 12.9
+},
+"pasta-magica_0": {
+"n": "Pasta mágica (500 g)",
+"v": 25.9
+},
+"percarbonato_0": {
+"n": "Percarbonato (450 g)",
+"v": 19.9
+},
+"percarbonato_1": {
+"n": "Percarbonato (1 kg)",
+"v": 32.9
+},
+"pereirao_0": {
+"n": "Pereirão (2 L)",
+"v": 24.9
+},
+"pereirao_1": {
+"n": "Pereirão (5 L)",
+"v": 52.9
+},
+"pinho-gel_0": {
+"n": "Pinho Gel (2 L)",
+"v": 19.9
+},
+"pinho-gel_1": {
+"n": "Pinho Gel (5 L)",
+"v": 36.9
+},
+"porcelanatech_0": {
+"n": "Porcelanatech (2 L)",
+"v": 25.9
+},
+"porcelanatech_1": {
+"n": "Porcelanatech (5 L)",
+"v": 52.9
+},
+"querosene-cremosa_0": {
+"n": "Querosene cremosa (1 L)",
+"v": 21.9
+},
+"removedor-zenlimp_0": {
+"n": "Removedor Zenlimp (1 L)",
+"v": 12.9
+},
+"ricardao_0": {
+"n": "Ricardão (2 L)",
+"v": 15.9
+},
+"ricardao_1": {
+"n": "Ricardão (5 L)",
+"v": 26.9
+},
+"sabao-alcalino_0": {
+"n": "Sabão alcalino (1 L)",
+"v": 22.9
+},
+"sabao-de-querosene_0": {
+"n": "Sabão de querosene (1 L)",
+"v": 19.9
+},
+"sabao-de-querosene_1": {
+"n": "Sabão de querosene (2 L)",
+"v": 33.9
+},
+"sabao-de-querosene_2": {
+"n": "Sabão de querosene (5 L)",
+"v": 52.9
+},
+"sabao-em-pedra-caseiro_0": {
+"n": "Sabão em pedra caseiro (unidade)",
+"v": 5.9
+},
+"sabao-liquido-azul_0": {
+"n": "Sabão líquido Azul (2 L)",
+"v": 17.9
+},
+"sabao-liquido-azul_1": {
+"n": "Sabão líquido Azul (5 L)",
+"v": 31.9
+},
+"sabao-liquido-coco_0": {
+"n": "Sabão líquido Coco (2 L)",
+"v": 17.9
+},
+"sabao-liquido-coco_1": {
+"n": "Sabão líquido Coco (5 L)",
+"v": 31.9
+},
+"sabao-liquido-verde_0": {
+"n": "Sabão líquido Verde (2 L)",
+"v": 17.9
+},
+"sabao-liquido-verde_1": {
+"n": "Sabão líquido Verde (5 L)",
+"v": 31.9
+},
+"sabonete-liquido_0": {
+"n": "Sabonete líquido (2 L)",
+"v": 20.9
+},
+"sabonete-liquido_1": {
+"n": "Sabonete líquido (5 L)",
+"v": 37.9
+},
+"shampoo-para-carro_0": {
+"n": "Shampoo para carro (2 L)",
+"v": 20.9
+},
+"shampoo-para-carro_1": {
+"n": "Shampoo para carro (5 L)",
+"v": 37.9
+},
+"silicone_0": {
+"n": "Silicone (500 g)",
+"v": 15.9
+},
+"silicone_1": {
+"n": "Silicone (3,600 kg)",
+"v": 59.9
+},
+"soda-em-escamas_0": {
+"n": "Soda em escamas (unidade)",
+"v": 33.9
+},
+"super-desinfetante_0": {
+"n": "Super Desinfetante (1 L)",
+"v": 13.9
+},
+"super-desinfetante_1": {
+"n": "Super Desinfetante (5 L)",
+"v": 42.9
+},
+"tira-manchas_0": {
+"n": "Tira Manchas (450 g)",
+"v": 24.9
+},
+"balde-colorido_0": {
+"n": "Balde colorido (15 L)",
+"v": 29.9
+},
+"limpa-azulejo_0": {
+"n": "Limpa Azulejo (sem cabo)",
+"v": 10.9
+},
+"limpa-azulejo_1": {
+"n": "Limpa Azulejo (com cabo)",
+"v": 14.9
+},
+"limpa-azulejo_2": {
+"n": "Limpa Azulejo (grande)",
+"v": 27.9
+},
+"limpa-vidro-com-cabo_0": {
+"n": "Limpa Vidro com cabo (unidade)",
+"v": 16.9
+},
+"pa_0": {
+"n": "Pá (unidade)",
+"v": 10.9
+},
+"rodo-simples_0": {
+"n": "Rodo simples (pequeno)",
+"v": 11.9
+},
+"rodo-simples_1": {
+"n": "Rodo simples (médio)",
+"v": 13.9
+},
+"rodo-simples_2": {
+"n": "Rodo simples (grande)",
+"v": 16.9
+},
+"tapete-macarrao_0": {
+"n": "Tapete macarrão (unidade)",
+"v": 31.9
+},
+"vassoura-capa-baby_0": {
+"n": "Vassoura Capa Baby (unidade)",
+"v": 18.9
+},
+"vassoura-canto_0": {
+"n": "Vassoura Canto (unidade)",
+"v": 17.9
+},
+"vassoura-de-pelo-sintetico_0": {
+"n": "Vassoura de pelo sintético (unidade)",
+"v": 18.9
+},
+"vassoura-esfregao_0": {
+"n": "Vassoura Esfregão (unidade)",
+"v": 17.9
+},
+"vassoura-fiory-com-cabo_0": {
+"n": "Vassoura Fiory com cabo (unidade)",
+"v": 19.9
+},
+"vassoura-iris-com-cabo_0": {
+"n": "Vassoura Íris com cabo (unidade)",
+"v": 13.9
+},
+"vassoura-mimada_0": {
+"n": "Vassoura Mimada (unidade)",
+"v": 23.9
+},
+"vassoura-novica_0": {
+"n": "Vassoura Noviça (unidade)",
+"v": 16.9
+},
+"vassoura-varre-tudo_0": {
+"n": "Vassoura Varre Tudo (unidade)",
+"v": 20.9
+}
+}
+}
