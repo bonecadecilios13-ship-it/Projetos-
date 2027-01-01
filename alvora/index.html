@@ -33,7 +33,7 @@ button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
 .pags{display:grid;gap:10px}.pags button{min-height:60px;text-align:left;padding:10px 16px;border-radius:14px;border:2px solid var(--lin);background:var(--card);font-weight:700}.pags small{display:block;font-weight:400;color:var(--mut)}.pags [aria-pressed=true]{border-color:var(--forte);background:var(--soft)}
 .p .st .bc{width:auto;height:44px;min-width:92px;padding:0 12px;border-radius:12px;font:700 17px/1 Jost,sans-serif;background:#0f7a4d;color:#fff}.p .st .bc:hover{background:#0b6540}
 .bar{box-shadow:0 -6px 20px rgba(6,26,24,.16)}.bar.tem{background:#0f3d3a;color:#fff;border-color:#0f3d3a}.bar.tem small{color:#d5dfdc}.bar .btn{font-size:18px;min-height:56px}header .btn{font-size:20px;min-height:58px;padding-inline:34px}
-#fim{background:#0f7a4d;color:#fff;font-size:19px;min-height:58px}.avs{margin:0;padding:12px 16px;color:#12302e;font-size:16px}
+#fim{background:#0f7a4d;color:#fff;font-size:19px;min-height:58px}.duo{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.avs{margin:0;padding:12px 16px;color:#12302e;font-size:16px}
 .rod{background:#0f3d3a;color:#fff;margin-top:36px;padding:32px 0 28px}.rod .g{display:grid;gap:26px}.rod h3{font:700 17px Jost,sans-serif;color:#d9c08a;margin:0 0 6px}.rod a{color:#fff;display:flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#d9c08a}.rod p{margin:0 0 8px}.rod .fim{border-top:1px solid #2f5a57;margin-top:24px;padding-top:16px;font-size:15px;color:#d5dfdc}
 @media(min-width:760px){.rod .g{grid-template-columns:1.2fr 1fr 1fr}}
 </style>
@@ -102,10 +102,14 @@ label{display:block;font-weight:700;margin:14px 0 6px}
 <section id="pedido" class="est" hidden><button class="btn li" id="volta" type="button">Voltar aos produtos</button><h2>Seu pedido</h2><div id="itens"></div><div id="soma"></div>
 <h3>Dia da entrega</h3><div class="dias" id="dias"></div>
 <h3>Onde entregar</h3><form id="f" novalidate>
-<label for="nome">Seu nome</label><input id="nome" autocomplete="name">
+<label for="nome">Seu nome</label><input id="nome" autocomplete="name" placeholder="Ex.: Ana Souza">
 <label for="fone">WhatsApp</label><input id="fone" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000">
-<label for="cond">Condomínio</label><input id="cond">
-<label for="casa">Casa, ou bloco e apartamento</label><input id="casa">
+<label for="rua">Rua e número</label><input id="rua" autocomplete="address-line1" placeholder="Ex.: Alameda Rio Negro, 100">
+<label for="cond">Condomínio (se tiver)</label><input id="cond" placeholder="Ex.: Alphaville 2">
+<label for="casa">Casa, ou bloco e apartamento</label><input id="casa" autocomplete="address-line2" placeholder="Ex.: Casa 10 ou Bloco B, apto 52">
+<div class="duo"><div><label for="bairro">Bairro</label><input id="bairro" autocomplete="address-level3" placeholder="Ex.: Alphaville"></div><div><label for="cidade">Cidade</label><input id="cidade" autocomplete="address-level2" placeholder="Ex.: Barueri"></div></div>
+<label for="cep">CEP (opcional)</label><input id="cep" inputmode="numeric" autocomplete="postal-code" maxlength="9" placeholder="Ex.: 06454-000">
+<p class="cui" style="margin:12px 0 0">Mora fora da região de Alphaville? Confirme a entrega pelo WhatsApp antes de pagar.</p>
 <label for="obs">Observação (opcional)</label><textarea id="obs" rows="2" placeholder="Ex.: deixar na portaria"></textarea>
 <div id="pgx" hidden><h3>Como quer pagar</h3><div class="pags" id="pags"><button type="button" data-pg="pix" aria-pressed="true">Pix<small>QR Code ou código para copiar</small></button><button type="button" data-pg="cartao" aria-pressed="false">Cartão<small>Pelo Mercado Pago</small></button></div></div>
 <label class="ace" for="ace"><input type="checkbox" id="ace"><span>Li e aceito os <a href="#termos">termos</a>, as regras de <a href="#trocas">troca e devolução</a> e a <a href="#privacidade">política de privacidade</a>.</span></label>
@@ -122,7 +126,7 @@ label{display:block;font-weight:700;margin:14px 0 6px}
 <p>A loja foi criada por Rebeca Lourenço e Júlio César.</p>
 <h3>De onde vêm os produtos</h3><p>A Alvora revende os produtos na embalagem original, com o rótulo de quem fabrica. A maior parte é da RC Produtos de Limpeza. Também vendemos outras marcas, sempre com o rótulo delas.</p>
 <h3>Quem vende</h3><p id="emp1"></p><p><a href="https://wa.me/5511959904249?text=Ol%C3%A1%2C%20J%C3%BAlio!%20Tenho%20uma%20d%C3%BAvida%20sobre%20a%20Alvora." target="_blank" rel="noopener">Tirar dúvida no WhatsApp</a></p></section>
-<section class="inf" id="entrega" hidden><button class="btn li" type="button" data-loja>Voltar aos produtos</button><h2>Entrega e pagamento</h2><p class=dt>Atualizado em 1º de janeiro de 2027.</p><h3>Onde entregamos</h3><p>Entregamos em condomínios, principalmente em Alphaville. Se você mora em outra região, confirme pelo WhatsApp antes de pagar.</p>
+<section class="inf" id="entrega" hidden><button class="btn li" type="button" data-loja>Voltar aos produtos</button><h2>Entrega e pagamento</h2><p class=dt>Atualizado em 1º de janeiro de 2027.</p><h3>Onde entregamos</h3><p>Entregamos em casas e condomínios, principalmente na região de Alphaville. Se você mora em outro lugar, confirme pelo WhatsApp antes de pagar.</p>
 <h3>Quanto custa</h3><p>A taxa de entrega é de <b class="tx"></b> por pedido. Ela aparece separada, antes de você pagar.</p>
 <h3>Quando chega</h3><p>Você escolhe o dia ao fechar o pedido. Para receber no dia seguinte, peça e pague até as 20h. Se algum produto faltar ou a entrega atrasar, o Júlio avisa pelo WhatsApp e você escolhe entre esperar, trocar o produto ou receber o dinheiro de volta.</p>
 <h3>Ao receber</h3><p>Confira os produtos na hora. Se um frasco estiver vazando, aberto ou trocado, não precisa aceitar. Tire uma foto e avise pelo WhatsApp.</p>
@@ -143,7 +147,7 @@ label{display:block;font-weight:700;margin:14px 0 6px}
 <h3>7. Em caso de acidente</h3><p>Ligue para o Disque-Intoxicação, <a href="tel:08007226001">0800 722 6001</a>, e tenha o rótulo em mãos. Em emergência, ligue <a href="tel:192">192</a> (SAMU). Não provoque vômito.</p>
 <h3>8. Reclamações</h3><p>Fale primeiro com a gente, que queremos resolver. Você também pode procurar o Procon ou o site consumidor.gov.br. Vale a lei brasileira, e você pode entrar com ação na cidade onde mora.</p></section>
 <section class="inf" id="privacidade" hidden><button class="btn li" type="button" data-loja>Voltar aos produtos</button><h2>Política de privacidade</h2><p class=dt>Atualizado em 1º de janeiro de 2027.</p><p>Aqui explicamos quais dados usamos e por quê, de acordo com a Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018). O responsável pelos dados é o Júlio César, da Alvora.</p>
-<h3>Quais dados usamos</h3><ul><li><b>Para entregar:</b> nome, WhatsApp, condomínio, casa ou apartamento e a observação que você escrever.</li><li><b>Do pedido:</b> produtos, valor, dia de entrega e comprovante de pagamento.</li><li><b>Técnicos:</b> seu endereço de internet (IP) e o tipo de aparelho, registrados pelos serviços que mantêm o site no ar.</li></ul>
+<h3>Quais dados usamos</h3><ul><li><b>Para entregar:</b> nome, WhatsApp, endereço, condomínio, casa ou apartamento e a observação que você escrever.</li><li><b>Do pedido:</b> produtos, valor, dia de entrega e comprovante de pagamento.</li><li><b>Técnicos:</b> seu endereço de internet (IP) e o tipo de aparelho, registrados pelos serviços que mantêm o site no ar.</li></ul>
 <p>Não pedimos CPF nem dados de cartão.</p>
 <h3>Para que usamos</h3><p>Para preparar, entregar e cobrar o pedido, responder você e cumprir a lei. Não vendemos seus dados e só mandamos promoções se você pedir.</p>
 <h3>Onde eles ficam</h3><p>O site não tem cadastro. Seu carrinho, seu endereço e seus últimos pedidos ficam guardados <b>neste aparelho</b>, para você não digitar de novo. O Júlio recebe os dados quando você envia o pedido no WhatsApp.</p><p><button class="btn li" type="button" id="apaga">Apagar meus dados deste aparelho</button></p>
@@ -314,13 +318,13 @@ $("busca").oninput=lista;
 $("cats").onclick=e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;$("busca").value="";document.querySelectorAll("#cats button").forEach(x=>x.setAttribute("aria-pressed",x===b));lista();$("loja").scrollIntoView()};
 $("comprar").onclick=()=>$("loja").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});$("ir").onclick=()=>ver("pedido");$("volta").onclick=()=>ver("loja");$("edita").onclick=()=>ver("pedido");
 $("dias").onclick=e=>{const b=e.target.closest("button");if(!b)return;S.dia=b.dataset.dia;$("err").textContent="";salva();document.querySelectorAll("#dias button").forEach(x=>x.setAttribute("aria-pressed",x===b))};
-const campos=["nome","fone","cond","casa","obs"];
+const campos=["nome","fone","rua","cond","casa","bairro","cidade","cep","obs"];
 campos.forEach(i=>$(i).oninput=()=>{S.d[i]=$(i).value;salva()});
 $("f").onsubmit=e=>{e.preventDefault();const d=S.d,g=i=>(d[i]||"").trim();const ok=datas().includes(S.dia);
- const er=!ok?["dias","Escolha o dia da entrega."]:!g("nome")?["nome","Escreva seu nome."]:g("fone").replace(/\D/g,"").length<10?["fone","Escreva seu WhatsApp com DDD."]:!g("cond")?["cond","Escreva o nome do condomínio."]:!g("casa")?["casa","Escreva a casa, ou bloco e apartamento."]:!$("ace").checked?["ace","Marque que você leu e aceita os termos."]:null;
+ const er=!ok?["dias","Escolha o dia da entrega."]:!g("nome")?["nome","Escreva seu nome."]:g("fone").replace(/\D/g,"").length<10?["fone","Escreva seu WhatsApp com DDD."]:!g("rua")?["rua","Escreva o nome da rua."]:!/\d|s\/?n/i.test(g("rua"))?["rua","Escreva também o número da rua. Se não tiver, escreva s/n."]:g("cond")&&!g("casa")?["casa","Escreva a casa, ou bloco e apartamento no condomínio."]:!g("bairro")?["bairro","Escreva o bairro."]:!g("cidade")?["cidade","Escreva a cidade."]:g("cep")&&g("cep").replace(/\D/g,"").length!==8?["cep","Confira o CEP: são 8 números."]:!$("ace").checked?["ace","Marque que você leu e aceita os termos."]:null;
  $("err").textContent=er?er[1]:"";if(er){if(er[0]==="dias"){carrinho();$("dias").scrollIntoView({block:"center"})}else $(er[0]).focus();return}
  const id="LIMP"+Math.random().toString(36).slice(2,7).toUpperCase().padEnd(5,"0"),total=Math.round((sub()+CFG.taxa)*100)/100;
- const cc=CART&&S.pg==="cartao";const txt=`Olá, Júlio! Pedido ${id} da Alvora\n\n`+Object.entries(S.c).map(([k,q])=>`${q}x ${IT[k].p.n}${IT[k].p.r?" / "+IT[k].p.r:""} (${IT[k].n}): ${R(IT[k].v*q)}`).join("\n")+`\n\nProdutos: ${R(sub())}\nEntrega: ${R(CFG.taxa)}\nTotal: ${R(total)}\nPagamento: ${cc?"cartão (Mercado Pago)":"Pix"}\n\nEntrega: ${S.dia}\nNome: ${g("nome")}\nWhatsApp: ${g("fone")}\nCondomínio: ${g("cond")}\nCasa/apto: ${g("casa")}`+(g("obs")?`\nObs.: ${g("obs")}`:"")+(cc?"":"\n\nVou enviar o comprovante aqui.");
+ const cc=CART&&S.pg==="cartao";const txt=`Olá, Júlio! Pedido ${id} da Alvora\n\n`+Object.entries(S.c).map(([k,q])=>`${q}x ${IT[k].p.n}${IT[k].p.r?" / "+IT[k].p.r:""} (${IT[k].n}): ${R(IT[k].v*q)}`).join("\n")+`\n\nProdutos: ${R(sub())}\nEntrega: ${R(CFG.taxa)}\nTotal: ${R(total)}\nPagamento: ${cc?"cartão (Mercado Pago)":"Pix"}\n\nEntrega: ${S.dia}\nNome: ${g("nome")}\nWhatsApp: ${g("fone")}\nEndereço: ${g("rua")}`+(g("cond")?`\nCondomínio: ${g("cond")}`:"")+(g("casa")?`\nCasa/apto: ${g("casa")}`:"")+`\nBairro: ${g("bairro")}\nCidade: ${g("cidade")}`+(g("cep")?`\nCEP: ${g("cep")}`:"")+(g("obs")?`\nObs.: ${g("obs")}`:"")+(cc?"":"\n\nVou enviar o comprovante aqui.");
  S.ped={id,total,txt,em:Date.now(),pg:cc?"cartao":"pix",c:{...S.c}};S.h=[S.ped,...S.h.filter(p=>p.id!==id)].slice(0,10);salva();if(!cc)return ver("pix");
  const b=$("fim"),o=b.textContent;b.disabled=true;b.textContent="Abrindo o Mercado Pago";
  fetch(CFG.api,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id,itens:S.c})}).then(r=>r.json()).then(r=>{if(!/^https:\/\/([a-z0-9-]+\.)*mercadopago\.com(\.br)?\//.test(r.url||""))throw 0;S.ped.url=r.url;S.v="pix";salva();location.href=r.url}).catch(()=>{S.h=S.h.filter(p=>p.id!==id);salva();$("err").textContent="Não deu para abrir o cartão agora. Tente de novo ou pague no Pix."}).finally(()=>{b.disabled=false;b.textContent=o})};
