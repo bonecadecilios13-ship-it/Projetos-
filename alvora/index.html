@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>if(!/(\/|\.html)$/.test(location.pathname))location.replace(location.pathname+"/"+location.search+location.hash)</script>
 <meta name="description" content="Produtos de limpeza entregues na sua casa. Escolha, pague no Pix e receba.">
-<meta property="og:title" content="Alvora"><meta property="og:description" content="Todos os produtos de limpeza na sua casa"><meta property="og:type" content="website"><meta property="og:url" content="https://boneca-de-cilios.vercel.app/alvora/"><meta property="og:image" content="https://boneca-de-cilios.vercel.app/alvora/fotos/whatsapp.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:title" content="Alvora"><meta property="og:description" content="Todos os produtos de limpeza na sua casa"><meta property="og:type" content="website"><meta property="og:url" content="https://boneca-de-cilios.vercel.app/alvora/"><meta property="og:image" content="https://boneca-de-cilios.vercel.app/alvora/fotos/capa-link.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <title>Alvora</title>
 <meta name="claude:search" content="Loja de pedidos de produtos de limpeza com entrega em condomínio. A cliente busca ou filtra os produtos, escolhe o tamanho, informa endereço e dia de entrega, paga no Pix e envia o pedido pelo WhatsApp. Verde-escuro com dourado, com fotos das garrafas na abertura. Também: catálogo, carrinho, delivery.">
 <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;600;700&display=swap" rel="stylesheet">
@@ -41,7 +41,7 @@ header .btn{display:inline-flex}
 .como .w{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 32px;padding-block:12px;text-align:center}
 @media(min-width:820px){header{min-height:560px;display:flex;align-items:center}header picture img{object-position:70% 100%}header .w{width:100%;text-align:left;padding-block:40px 90px}.mk{justify-content:flex-start}.mk svg{width:88px;height:92px}header p{margin:12px 0 22px;font-size:24px;max-width:15em}}
 </style>
-<header id="topo"><picture><source media="(min-width:820px)" srcset="fotos/capa.jpg"><img src="fotos/capa-celular.jpg" alt="Produtos de limpeza com o rótulo da Alvora: amaciantes, sabões líquidos, detergente e multiuso"></picture>
+<header id="topo"><picture><source media="(min-width:820px)" srcset="fotos/capa.jpg"><img src="fotos/capa-celular.jpg" alt="Produtos de limpeza: amaciante, sabão líquido, desinfetante, detergente e limpador de porcelanato"></picture>
 <div class="w"><div class="mk"><svg viewBox="0 0 210 220" aria-hidden="true" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"><path d="M105 12C88 78 58 150 16 206"/><path d="M105 12C122 78 152 150 194 206"/><path d="M105 108C118 130 129 144 129 161A24 24 0 0 1 81 161C81 144 92 130 105 108Z" fill="#d9c08a" stroke="none"/></svg><h1>Alvora</h1></div><p>Todos os produtos de limpeza na sua casa</p><button class="btn" id="comprar" type="button">Escolher produtos</button></div></header>
 <div class="como" id="como"><div class="w"><span>Taxa de entrega <b id="taxaTxt"></b></span></div></div>
 
@@ -121,10 +121,10 @@ const P=[
 {"id":"agua-sanitaria-perfumada","n":"Água sanitária perfumada","c":"Banheiro","d":"galao","k":"#a99bc4","t":[["2 L",11.9],["5 L",20.9]],"f":"fotos/agua-sanitaria-perfumada.jpg"},
 {"id":"alcool-70-em-gel","n":"Álcool 70% em gel","c":"Limpeza geral","d":"galao","k":"#7fb0bf","t":[["5 L",67.9]],"f":"fotos/alcool-70-em-gel.jpg"},
 {"id":"alcool-perfumado","n":"Álcool perfumado","c":"Casa perfumada","d":"galao","k":"#d9a066","t":[["2 L",11.9],["5 L",20.9]],"f":"fotos/alcool-perfumado.jpg"},
-{"id":"amaciante-orquidea","n":"Flor de Seda","c":"Roupas","d":"galao","k":"#d98a9e","t":[["2 L",12.9],["5 L",23.9]],"r":"Amaciante Orquídea","f":"fotos/amaciante-orquidea.jpg"},
-{"id":"amaciante-brisa","n":"Brisa da Manhã","c":"Roupas","d":"galao","k":"#7fb0bf","t":[["2 L",12.9],["5 L",23.9]],"r":"Amaciante Brisa","f":"fotos/amaciante-brisa.jpg"},
-{"id":"amaciante-sonho-bom","n":"Lençol de Nuvem","c":"Roupas","d":"galao","k":"#a99bc4","t":[["2 L",12.9],["5 L",23.9]],"r":"Amaciante Sonho Bom","f":"fotos/amaciante-sonho-bom.jpg"},
-{"id":"amaciante-petalas","n":"Jardim de Algodão","c":"Roupas","d":"galao","k":"#d9a066","t":[["2 L",12.9],["5 L",23.9]],"r":"Amaciante Pétalas","f":"fotos/amaciante-petalas.jpg"},
+{"id":"amaciante-orquidea","n":"Amaciante Orquídea","c":"Roupas","d":"galao","k":"#d98a9e","t":[["2 L",12.9],["5 L",23.9]],"f":"fotos/amaciante-orquidea.jpg"},
+{"id":"amaciante-brisa","n":"Amaciante Brisa","c":"Roupas","d":"galao","k":"#7fb0bf","t":[["2 L",12.9],["5 L",23.9]],"f":"fotos/amaciante-brisa.jpg"},
+{"id":"amaciante-sonho-bom","n":"Amaciante Sonho Bom","c":"Roupas","d":"galao","k":"#a99bc4","t":[["2 L",12.9],["5 L",23.9]],"f":"fotos/amaciante-sonho-bom.jpg"},
+{"id":"amaciante-petalas","n":"Amaciante Pétalas","c":"Roupas","d":"galao","k":"#d9a066","t":[["2 L",12.9],["5 L",23.9]],"f":"fotos/amaciante-petalas.jpg"},
 {"id":"avarex-black","n":"Avarex Black","c":"Roupas","d":"pote","k":"#4a4f4e","t":[["1 kg",32.9]],"f":"fotos/avarex-black.jpg"},
 {"id":"avarex-roupas-brancas","n":"Avarex roupas brancas","c":"Roupas","d":"galao","k":"#b4bcbd","t":[["2 L",14.9],["5 L",25.9]],"f":"fotos/avarex-roupas-brancas.jpg"},
 {"id":"avarex-roupas-coloridas","n":"Avarex roupas coloridas","c":"Roupas","d":"galao","k":"#d98a9e","t":[["2 L",14.9],["5 L",23.9]],"f":"fotos/avarex-roupas-coloridas.jpg"},
@@ -134,12 +134,12 @@ const P=[
 {"id":"borrifador-bolinha","n":"Borrifador bolinha","c":"Limpeza geral","d":"spray","k":"#7fb0bf","t":[["350 mL",7.9]],"f":"fotos/borrifador-bolinha.jpg"},
 {"id":"cheirinho-rc","n":"Cheirinho RC","c":"Casa perfumada","d":"spray","k":"#d98a9e","t":[["500 mL sem borrifador",15.9],["500 mL com borrifador",19.9],["2 L",44.9],["5 L",119.9]],"f":"fotos/cheirinho-rc.jpg"},
 {"id":"cheirinho-sampa-clean","n":"Cheirinho Sampa Clean","c":"Casa perfumada","d":"spray","k":"#d98a9e","t":[["unidade",17.9]],"f":"fotos/cheirinho-sampa-clean.jpg"},
-{"id":"cloro-gel","n":"Branco Total","c":"Banheiro","d":"galao","k":"#7ea98a","t":[["2 L",19.9],["5 L",36.9]],"r":"Cloro gel","f":"fotos/cloro-gel.jpg"},
+{"id":"cloro-gel","n":"Cloro gel","c":"Banheiro","d":"galao","k":"#7ea98a","t":[["2 L",19.9],["5 L",36.9]],"f":"fotos/cloro-gel.jpg"},
 {"id":"cloro-liquido","n":"Cloro líquido","c":"Banheiro","d":"galao","k":"#7fb0bf","t":[["2 L",17.9],["5 L",30.9]],"f":"fotos/cloro-liquido.jpg"},
-{"id":"desinfetante","n":"Casa Serena","c":"Banheiro","d":"galao","k":"#a99bc4","t":[["2 L",7.9],["5 L",16.9]],"r":"Desinfetante","f":"fotos/desinfetante.jpg"},
-{"id":"detergente-neutro","n":"Louça Leve","c":"Cozinha","d":"galao","k":"#d9c08a","t":[["2 L",13.9],["5 L",25.9]],"r":"Detergente Neutro","f":"fotos/detergente-neutro.jpg"},
-{"id":"detergente-maca","n":"Maçã do Pomar","c":"Cozinha","d":"galao","k":"#c9584f","t":[["2 L",13.9],["5 L",25.9]],"r":"Detergente Maçã","f":"fotos/detergente-maca.jpg"},
-{"id":"detergente-clear","n":"Cristalino","c":"Cozinha","d":"galao","k":"#b4bcbd","t":[["2 L",13.9]],"r":"Detergente Clear","f":"fotos/detergente-clear.jpg"},
+{"id":"desinfetante","n":"Desinfetante","c":"Banheiro","d":"galao","k":"#a99bc4","t":[["2 L",7.9],["5 L",16.9]],"f":"fotos/desinfetante.jpg"},
+{"id":"detergente-neutro","n":"Detergente Neutro","c":"Cozinha","d":"galao","k":"#d9c08a","t":[["2 L",13.9],["5 L",25.9]],"f":"fotos/detergente-neutro.jpg"},
+{"id":"detergente-maca","n":"Detergente Maçã","c":"Cozinha","d":"galao","k":"#c9584f","t":[["2 L",13.9],["5 L",25.9]],"f":"fotos/detergente-maca.jpg"},
+{"id":"detergente-clear","n":"Detergente Clear","c":"Cozinha","d":"galao","k":"#b4bcbd","t":[["2 L",13.9]],"f":"fotos/detergente-clear.jpg"},
 {"id":"difusor-de-palitos-fyora","n":"Difusor de palitos Fyora","c":"Casa perfumada","d":"spray","k":"#a99bc4","t":[["unidade",30.9]],"f":"fotos/difusor-de-palitos-fyora.jpg"},
 {"id":"glicerina","n":"Glicerina","c":"Limpeza geral","d":"galao","k":"#7ea98a","t":[["500 mL",14.9]],"f":"fotos/glicerina.jpg"},
 {"id":"home-spray-fyora","n":"Home Spray Fyora","c":"Casa perfumada","d":"spray","k":"#d98a9e","t":[["unidade",25.9]],"f":"fotos/home-spray-fyora.jpg"},
@@ -152,7 +152,7 @@ const P=[
 {"id":"limpador-perfumado-base-1-25","n":"Limpador perfumado base 1/25","c":"Casa perfumada","d":"spray","k":"#a99bc4","t":[["1 L",33.9]],"f":"fotos/limpador-perfumado-base-1-25.jpg"},
 {"id":"lustra-movel","n":"Lustra Móvel","c":"Limpeza geral","d":"galao","k":"#d9a066","t":[["500 mL",11.9]],"f":"fotos/lustra-movel.jpg"},
 {"id":"maridao","n":"Maridão","c":"Limpeza geral","d":"galao","k":"#d9a066","t":[["2 L",14.9],["5 L",25.9]],"f":"fotos/maridao.jpg"},
-{"id":"multiuso","n":"Toque de Luz","c":"Limpeza geral","d":"galao","k":"#7fb0bf","t":[["2 L",14.9],["5 L",28.9]],"r":"Multiuso","f":"fotos/multiuso.jpg"},
+{"id":"multiuso","n":"Multiuso","c":"Limpeza geral","d":"galao","k":"#7fb0bf","t":[["2 L",14.9],["5 L",28.9]],"f":"fotos/multiuso.jpg"},
 {"id":"oleo-fyora-tipo-coala","n":"Óleo Fyora tipo Coala","c":"Casa perfumada","d":"spray","k":"#a99bc4","t":[["unidade",10.9]],"f":"fotos/oleo-fyora-tipo-coala.jpg"},
 {"id":"optimos-limpa-piso","n":"Optimos Limpa Piso","c":"Pisos","d":"galao","k":"#7fb0bf","t":[["2 L",14.9],["5 L",25.9]],"f":"fotos/optimos-limpa-piso.jpg"},
 {"id":"pasta-de-brilho-no-saquinho","n":"Pasta de brilho no saquinho","c":"Cozinha","d":"pote","k":"#d98a9e","t":[["500 g",9.9]],"f":"fotos/pasta-de-brilho-no-saquinho.jpg"},
@@ -160,17 +160,17 @@ const P=[
 {"id":"pasta-magica","n":"Pasta mágica","c":"Cozinha","d":"pote","k":"#d98a9e","t":[["500 g",25.9]],"f":"fotos/pasta-magica.jpg"},
 {"id":"percarbonato","n":"Percarbonato","c":"Roupas","d":"pote","k":"#a8425c","t":[["450 g",19.9],["1 kg",32.9]],"f":"fotos/percarbonato.jpg"},
 {"id":"pereirao","n":"Pereirão","c":"Cozinha","d":"galao","k":"#d9a066","t":[["2 L",24.9],["5 L",52.9]],"r":"Limpa forno","f":"fotos/pereirao.jpg"},
-{"id":"pinho-gel","n":"Bosque de Pinho","c":"Banheiro","d":"galao","k":"#7ea98a","t":[["2 L",19.9],["5 L",36.9]],"r":"Pinho Gel","f":"fotos/pinho-gel.jpg"},
+{"id":"pinho-gel","n":"Pinho Gel","c":"Banheiro","d":"galao","k":"#7ea98a","t":[["2 L",19.9],["5 L",36.9]],"f":"fotos/pinho-gel.jpg"},
 {"id":"porcelanatech","n":"Porcelanatech","c":"Pisos","d":"galao","k":"#7fb0bf","t":[["2 L",25.9],["5 L",52.9]],"f":"fotos/porcelanatech.jpg"},
-{"id":"querosene-cremosa","n":"Brilho de Lavanda","c":"Limpeza geral","d":"galao","k":"#7ea98a","t":[["1 L",21.9]],"r":"Querosene cremosa","f":"fotos/querosene-cremosa.jpg"},
+{"id":"querosene-cremosa","n":"Querosene cremosa","c":"Limpeza geral","d":"galao","k":"#7ea98a","t":[["1 L",21.9]],"f":"fotos/querosene-cremosa.jpg"},
 {"id":"removedor-zenlimp","n":"Removedor Zenlimp","c":"Limpeza geral","d":"galao","k":"#d9a066","t":[["1 L",12.9]],"f":"fotos/removedor-zenlimp.jpg"},
 {"id":"ricardao","n":"Ricardão","c":"Limpeza geral","d":"galao","k":"#d9a066","t":[["2 L",15.9],["5 L",26.9]],"f":"fotos/ricardao.jpg"},
 {"id":"sabao-alcalino","n":"Sabão alcalino","c":"Limpeza geral","d":"galao","k":"#7ea98a","t":[["1 L",22.9]],"f":"fotos/sabao-alcalino.jpg"},
-{"id":"sabao-de-querosene","n":"Azul Profundo","c":"Limpeza geral","d":"galao","k":"#7ea98a","t":[["1 L",19.9],["2 L",33.9],["5 L",52.9]],"r":"Sabão de querosene","f":"fotos/sabao-de-querosene.jpg"},
+{"id":"sabao-de-querosene","n":"Sabão de querosene","c":"Limpeza geral","d":"galao","k":"#7ea98a","t":[["1 L",19.9],["2 L",33.9],["5 L",52.9]],"f":"fotos/sabao-de-querosene.jpg"},
 {"id":"sabao-em-pedra-caseiro","n":"Sabão em pedra caseiro","c":"Cozinha","d":"barra","k":"#7ea98a","t":[["unidade",5.9]],"f":"fotos/sabao-em-pedra-caseiro.jpg"},
-{"id":"sabao-liquido-azul","n":"Azul Sereno","c":"Roupas","d":"galao","k":"#7fb0bf","t":[["2 L",17.9],["5 L",31.9]],"r":"Sabão líquido Azul","f":"fotos/sabao-liquido-azul.jpg"},
-{"id":"sabao-liquido-coco","n":"Coco & Linho","c":"Roupas","d":"galao","k":"#b4bcbd","t":[["2 L",17.9],["5 L",31.9]],"r":"Sabão líquido Coco","f":"fotos/sabao-liquido-coco.jpg"},
-{"id":"sabao-liquido-verde","n":"Verde Campo","c":"Roupas","d":"galao","k":"#7ea98a","t":[["2 L",17.9],["5 L",31.9]],"r":"Sabão líquido Verde","f":"fotos/sabao-liquido-verde.jpg"},
+{"id":"sabao-liquido-azul","n":"Sabão líquido Azul","c":"Roupas","d":"galao","k":"#7fb0bf","t":[["2 L",17.9],["5 L",31.9]],"f":"fotos/sabao-liquido-azul.jpg"},
+{"id":"sabao-liquido-coco","n":"Sabão líquido Coco","c":"Roupas","d":"galao","k":"#b4bcbd","t":[["2 L",17.9],["5 L",31.9]],"f":"fotos/sabao-liquido-coco.jpg"},
+{"id":"sabao-liquido-verde","n":"Sabão líquido Verde","c":"Roupas","d":"galao","k":"#7ea98a","t":[["2 L",17.9],["5 L",31.9]],"f":"fotos/sabao-liquido-verde.jpg"},
 {"id":"sabonete-liquido","n":"Sabonete líquido","c":"Banheiro","d":"galao","k":"#d98a9e","t":[["2 L",20.9],["5 L",37.9]],"f":"fotos/sabonete-liquido.jpg"},
 {"id":"shampoo-para-carro","n":"Shampoo para carro","c":"Carro","d":"galao","k":"#4f7f95","t":[["2 L",20.9],["5 L",37.9]],"f":"fotos/shampoo-para-carro.jpg"},
 {"id":"silicone","n":"Silicone","c":"Carro","d":"pote","k":"#4a4f4e","t":[["500 g",15.9],["3,600 kg",59.9]],"f":"fotos/silicone.jpg"},
@@ -192,12 +192,12 @@ const P=[
 {"id":"vassoura-mimada","n":"Vassoura Mimada","c":"Vassouras e acessórios","d":"vassoura","k":"#7fb0bf","t":[["unidade",23.9]],"f":"fotos/vassoura-mimada.jpg"},
 {"id":"vassoura-novica","n":"Vassoura Noviça","c":"Vassouras e acessórios","d":"vassoura","k":"#7fb0bf","t":[["unidade",16.9]],"f":"fotos/vassoura-novica.jpg"},
 {"id":"vassoura-varre-tudo","n":"Vassoura Varre Tudo","c":"Vassouras e acessórios","d":"vassoura","k":"#7fb0bf","t":[["unidade",20.9]],"f":"fotos/vassoura-varre-tudo.jpg"},
-{"id":"super-pinho","n":"Pinho Silvestre","r":"Limpador perfumado Super Pinho","c":"Casa perfumada","d":"galao","k":"#7ea98a","t":[["2 L",0]],"em":1,"f":"fotos/super-pinho.jpg"},
-{"id":"casa-e-perfume","n":"Jasmim da Tarde","r":"Limpador perfumado Casa e Perfume","c":"Casa perfumada","d":"galao","k":"#7ea98a","t":[["2 L",0]],"em":1,"f":"fotos/casa-e-perfume.jpg"},
-{"id":"verao","n":"Noite de Verão","r":"Limpador perfumado Verão","c":"Casa perfumada","d":"galao","k":"#7ea98a","t":[["2 L",0]],"em":1,"f":"fotos/verao.jpg"},
-{"id":"limpador-sonho-bom","n":"Doce Repouso","r":"Limpador perfumado Sonho Bom","c":"Casa perfumada","d":"galao","k":"#7ea98a","t":[["5 L",0]],"em":1,"f":"fotos/limpador-sonho-bom.jpg"},
-{"id":"aromatizador-orquidea","n":"Orquídea Real","r":"Super Aromatizador Orquídea Negra","c":"Casa perfumada","d":"galao","k":"#7ea98a","t":[["1 L",0]],"em":1,"f":"fotos/aromatizador-orquidea.jpg"},
-{"id":"aromatizador-cha","n":"Jardim de Chá","r":"Super Aromatizador Chá Branco","c":"Casa perfumada","d":"galao","k":"#7ea98a","t":[["1 L",0]],"em":1,"f":"fotos/aromatizador-cha.jpg"}
+{"id":"super-pinho","n":"Super Pinho","r":"Limpador perfumado","c":"Casa perfumada","d":"galao","k":"#7ea98a","t":[["2 L",0]],"em":1,"f":"fotos/super-pinho.jpg"},
+{"id":"casa-e-perfume","n":"Casa e Perfume","r":"Limpador perfumado","c":"Casa perfumada","d":"galao","k":"#7ea98a","t":[["2 L",0]],"em":1,"f":"fotos/casa-e-perfume.jpg"},
+{"id":"verao","n":"Verão","r":"Limpador perfumado","c":"Casa perfumada","d":"galao","k":"#7ea98a","t":[["2 L",0]],"em":1,"f":"fotos/verao.jpg"},
+{"id":"limpador-sonho-bom","n":"Sonho Bom","r":"Limpador perfumado","c":"Casa perfumada","d":"galao","k":"#7ea98a","t":[["5 L",0]],"em":1,"f":"fotos/limpador-sonho-bom.jpg"},
+{"id":"aromatizador-orquidea","n":"Orquídea Negra","r":"Super Aromatizador","c":"Casa perfumada","d":"galao","k":"#7ea98a","t":[["1 L",0]],"em":1,"f":"fotos/aromatizador-orquidea.jpg"},
+{"id":"aromatizador-cha","n":"Chá Branco","r":"Super Aromatizador","c":"Casa perfumada","d":"galao","k":"#7ea98a","t":[["1 L",0]],"em":1,"f":"fotos/aromatizador-cha.jpg"}
 ];
 const CATS=["Roupas","Banheiro","Cozinha","Pisos","Casa perfumada","Limpeza geral","Carro","Vassouras e acessórios"];
 const $=i=>document.getElementById(i),R=v=>"R$ "+v.toFixed(2).replace(".",","),E=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
