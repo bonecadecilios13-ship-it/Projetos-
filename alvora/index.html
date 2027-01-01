@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>if(!/(\/|\.html)$/.test(location.pathname))location.replace(location.pathname+"/"+location.search+location.hash)</script>
+<meta name="description" content="Produtos de limpeza entregues na sua casa. Escolha, pague no Pix e receba.">
+<meta property="og:title" content="Alvora"><meta property="og:description" content="Todos os produtos de limpeza na sua casa"><meta property="og:type" content="website"><meta property="og:url" content="https://boneca-de-cilios.vercel.app/alvora/"><meta property="og:image" content="https://boneca-de-cilios.vercel.app/alvora/fotos/whatsapp.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<title>Alvora</title>
+<meta name="claude:search" content="Loja de pedidos de produtos de limpeza com entrega em condomínio. A cliente busca ou filtra os produtos, escolhe o tamanho, informa endereço e dia de entrega, paga no Pix e envia o pedido pelo WhatsApp. Verde-escuro com dourado, com fotos das garrafas na abertura. Também: catálogo, carrinho, delivery.">
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a2422);--ink:light-dark(#12302e,#f3f6f2);--mut:light-dark(#546a67,#b4c6c1);--azul:#0f3d3a;--sol:#d9c08a;--rosa:light-dark(#a33a50,#ffb0bd);--card:light-dark(#fff,#12383a);--lin:light-dark(#d5dfdc,#2f5a57);--soft:light-dark(#edf3f0,#1c4a47);--forte:light-dark(#0f3d3a,#d9c08a);--bt:light-dark(#0f3d3a,#d9c08a);--btx:light-dark(#fff,#0f3d3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Jost,system-ui,sans-serif;overflow-x:clip;padding-bottom:96px}
+h1,h2,h3{font-family:Italiana,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+.w{max-width:1120px;margin:0 auto;padding-inline:16px}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--rosa);outline-offset:2px}
+.btn{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:10px 22px;border:0;border-radius:14px;background:var(--sol);color:#0f3d3a;font-weight:700;text-decoration:none}
+.btn.az{background:var(--bt);color:var(--btx)}.btn.li{background:none;color:var(--ink);border:2px solid var(--lin)}
+.btn:disabled{opacity:.5}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* respiro entre preço e quantidade */
+.p>div{min-width:0}.p .t{gap:8px 18px;padding:9px 0;flex-wrap:wrap}.p .st{margin-left:auto;gap:2px}.p .st button{width:36px;height:36px;font-size:20px;position:relative}.p .st button::after{content:"";position:absolute;inset:-5px}.p .st output{min-width:24px}
+@media(max-width:520px){.p.cf{grid-template-columns:96px minmax(0,1fr)!important}.p.cf .ft{width:96px;height:116px}}
+@media(max-width:380px){.p.cf{grid-template-columns:82px minmax(0,1fr)!important}.p.cf .ft{width:82px;height:100px}}
+</style>
+</head>
+<body>
+<style>
+header{position:relative;background:#0f3d3a;color:#fff;overflow:hidden;min-height:min(150vw,640px)}
+header picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+header .w{position:relative;padding-top:26px;text-align:center}
+.mk{display:flex;align-items:center;justify-content:center;gap:14px}.mk svg{width:58px;height:62px;flex:none}
+header h1{font-size:clamp(60px,17vw,112px);letter-spacing:2px;-webkit-text-stroke:.7px}
+header p{margin:8px auto 14px;font-size:20px;line-height:1.3;max-width:20em}
+header .btn{display:inline-flex}
+.como{background:var(--sol);color:#0f3d3a;font-weight:700}
+.como .w{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 32px;padding-block:12px;text-align:center}
+@media(min-width:820px){header{min-height:560px;display:flex;align-items:center}header picture img{object-position:70% 100%}header .w{width:100%;text-align:left;padding-block:40px 90px}.mk{justify-content:flex-start}.mk svg{width:88px;height:92px}header p{margin:12px 0 22px;font-size:24px;max-width:15em}}
+</style>
+<header id="topo"><picture><source media="(min-width:820px)" srcset="fotos/capa.jpg"><img src="fotos/capa-celular.jpg" alt="Produtos de limpeza com o rótulo da Alvora: amaciantes, sabões líquidos, detergente e multiuso"></picture>
+<div class="w"><div class="mk"><svg viewBox="0 0 210 220" aria-hidden="true" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"><path d="M105 12C88 78 58 150 16 206"/><path d="M105 12C122 78 152 150 194 206"/><path d="M105 108C118 130 129 144 129 161A24 24 0 0 1 81 161C81 144 92 130 105 108Z" fill="#d9c08a" stroke="none"/></svg><h1>Alvora</h1></div><p>Todos os produtos de limpeza na sua casa</p><button class="btn" id="comprar" type="button">Escolher produtos</button></div></header>
+<div class="como" id="como"><div class="w"><span>Taxa de entrega <b id="taxaTxt"></b></span></div></div>
+
+<style>
+.fer{position:sticky;top:0;z-index:4;background:var(--bg);padding-block:12px 8px;border-bottom:1px solid var(--lin)}
+#busca{width:100%;min-height:48px;padding:10px 16px;border-radius:14px;border:2px solid var(--lin);background:var(--card);font-size:16px}
+.cats{display:flex;gap:8px;overflow-x:auto;padding:10px 2px 4px}
+.cats button{flex:none;min-height:44px;padding:6px 16px;border-radius:99px;border:2px solid var(--lin);background:var(--card);font-weight:700}
+.cats [aria-pressed=true]{background:var(--bt);border-color:var(--bt);color:var(--btx)}
+#lista h2{font-size:36px;margin:28px 0 12px}
+.gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px}
+.p{display:grid;grid-template-columns:92px 1fr;gap:12px;background:var(--card);border:2px solid var(--lin);border-radius:18px;padding:12px;align-items:start}
+.p.on{border-color:var(--forte)}
+.ft{width:92px;height:104px;border-radius:12px;background:var(--soft);display:grid;place-items:center;overflow:hidden}
+.p.cf{grid-template-columns:112px 1fr}.cf .ft{width:112px;height:134px;border:0;padding:0;cursor:zoom-in}.ft img{width:100%;height:100%;object-fit:cover;display:block}#zoom{border:0;padding:0;border-radius:18px;background:#edf3f0;max-width:min(92vw,520px)}#zoom::backdrop{background:rgba(6,26,24,.75)}#zoom img{display:block;width:100%;height:auto;max-height:78vh;object-fit:contain}#zoom button{width:100%;border-radius:0}.ft svg{height:92px;width:76px}
+.p .rl{display:block;color:var(--mut);font-size:14px;line-height:1.25;margin-bottom:4px}.p h3{font:700 17px/1.2 Jost,sans-serif;margin:2px 0 4px}
+.t{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:50px;border-top:1px solid var(--lin)}
+.t:first-of-type{border:0}
+.t small{display:block;font-size:14px;color:var(--mut);line-height:1.2}.t b{font-size:18px;white-space:nowrap}
+.st{display:flex;align-items:center;gap:4px;flex:none}
+.st button{width:44px;height:44px;border-radius:50%;border:0;background:var(--bt);color:var(--btx);font:700 22px/1 Jost}
+.st .me{background:var(--soft);color:var(--ink)}.st output{min-width:26px;text-align:center;font-weight:700}
+.cui{font-size:14px;color:var(--mut);margin:28px 0}
+</style>
+<main id="loja"><div class="fer"><div class="w"><input id="busca" type="search" placeholder="Buscar: amaciante, cloro, vassoura" aria-label="Buscar produto"><div class="cats" id="cats"></div></div></div>
+<div class="w"><div id="lista"></div><p class="cui">Imagens ilustrativas: a cor do produto e a embalagem podem variar. Leia o rótulo antes de usar. Guarde os produtos longe de crianças e animais. Nunca misture água sanitária ou cloro com outros produtos.</p></div></main>
+
+<style>
+.est{max-width:640px;margin:0 auto;padding:20px 16px}
+.est h2{font-size:42px;margin:14px 0}.est h3{font-size:30px;margin:28px 0 10px}
+.it{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--lin)}
+.it small{display:block;color:var(--mut)}
+.so{display:flex;justify-content:space-between;padding:5px 0}.so.to{font-size:24px;font-weight:700;border-top:2px solid var(--ink);margin-top:6px;padding-top:10px}
+label{display:block;font-weight:700;margin:14px 0 6px}
+.est input,.est textarea{width:100%;min-height:50px;padding:12px 14px;border-radius:12px;border:2px solid var(--lin);background:var(--card);font-size:16px}
+.dias{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dias button{min-height:60px;border-radius:14px;border:2px solid var(--lin);background:var(--card);font-weight:700}
+.dias [aria-pressed=true]{background:var(--bt);border-color:var(--bt);color:var(--btx)}
+.err{color:var(--rosa);font-weight:700;min-height:1.5em;margin:12px 0}
+.av{background:var(--sol);color:#0f3d3a;border-radius:14px;padding:12px 16px;font-weight:700}
+#qr{background:#fff;width:256px;max-width:100%;padding:10px;border-radius:16px;margin:18px auto;border:2px solid var(--lin)}#qr svg{display:block;width:100%;height:auto}
+#cod{font:13px/1.45 ui-monospace,monospace;background:var(--soft);padding:12px;border-radius:12px;overflow-wrap:anywhere;user-select:all}
+#msg{white-space:pre-wrap;background:var(--soft);padding:12px;border-radius:12px;font-size:15px}
+.ac{display:grid;gap:10px;margin:16px 0}
+.bar{position:fixed;inset:auto 0 0;z-index:5;background:var(--card);border-top:2px solid var(--lin);padding:10px 0}
+.bar .w{display:flex;justify-content:space-between;align-items:center;gap:12px}.bar small{display:block;color:var(--mut)}.bar b{font-size:22px;white-space:nowrap}
+</style>
+<section id="pedido" class="est" hidden><button class="btn li" id="volta" type="button">Voltar aos produtos</button><h2>Seu pedido</h2><div id="itens"></div><div id="soma"></div>
+<h3>Dia da entrega</h3><div class="dias" id="dias"></div>
+<h3>Onde entregar</h3><form id="f" novalidate>
+<label for="nome">Seu nome</label><input id="nome" autocomplete="name">
+<label for="fone">WhatsApp</label><input id="fone" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000">
+<label for="cond">Condomínio</label><input id="cond">
+<label for="casa">Casa, ou bloco e apartamento</label><input id="casa">
+<label for="obs">Observação (opcional)</label><textarea id="obs" rows="2" placeholder="Ex.: deixar na portaria"></textarea>
+<p class="err" id="err" role="alert"></p><button class="btn" style="width:100%">Ir para o Pix</button></form></section>
+
+<section id="pix" class="est" hidden><h2>Pague no Pix</h2><div class="so to" style="border:0"><span>Total</span><span id="pv"></span></div>
+<div id="qr"></div><div id="cod"></div>
+<div class="ac"><button class="btn az" id="cp" type="button">Copiar código Pix</button><a class="btn" id="zap" target="_blank" rel="noopener">Já paguei, enviar pedido no WhatsApp</a></div>
+<p class="av">O pedido só chega ao Júlio quando você envia a mensagem no WhatsApp. Mande junto o comprovante do Pix. Ele separa os produtos depois que o pagamento cai.</p>
+<h3>Resumo do pedido</h3><div id="msg"></div>
+<div class="ac"><button class="btn li" id="cm" type="button">Copiar resumo</button><button class="btn li" id="edita" type="button">Alterar pedido</button><button class="btn li" id="novo" type="button">Fazer novo pedido</button></div><p class="cui" id="num"></p></section>
+
+<dialog id="zoom"><img id="zi" alt=""><button class="btn" id="zf" type="button">Fechar</button></dialog>
+<div class="bar" id="bar"><div class="w"><div><small id="bq">Carrinho vazio</small><b id="bt">R$ 0,00</b></div><button class="btn" id="ir" type="button" disabled>Ver pedido</button></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script>
+{
+/* ===== CONFIGURAÇÃO: mude aqui ===== */
+const CFG={taxa:20, dias:[0,1,2,3,4,5,6], corte:20, /* dias: 0=dom 1=seg 2=ter 3=qua 4=qui 5=sex 6=sáb; corte: hora limite na véspera */
+ pixChave:"26553166811",pixNome:"JULIO CESAR",pixCidade:"SAO PAULO",zap:"5511959904249"};
+/* foto: coloque o caminho do arquivo em "f" do produto. esg:1 marca como esgotado */
+const P=[
+{"id":"agua-sanitaria","n":"Água sanitária","c":"Banheiro","d":"galao","k":"#7fb0bf","t":[["2 L",7.9],["5 L",16.9]],"f":"fotos/agua-sanitaria.jpg"},
+{"id":"agua-sanitaria-perfumada","n":"Água sanitária perfumada","c":"Banheiro","d":"galao","k":"#a99bc4","t":[["2 L",11.9],["5 L",20.9]],"f":"fotos/agua-sanitaria-perfumada.jpg"},
+{"id":"alcool-70-em-gel","n":"Álcool 70% em gel","c":"Limpeza geral","d":"galao","k":"#7fb0bf","t":[["5 L",67.9]],"f":"fotos/alcool-70-em-gel.jpg"},
+{"id":"alcool-perfumado","n":"Álcool perfumado","c":"Casa perfumada","d":"galao","k":"#d9a066","t":[["2 L",11.9],["5 L",20.9]],"f":"fotos/alcool-perfumado.jpg"},
+{"id":"amaciante-orquidea","n":"Flor de Seda","c":"Roupas","d":"galao","k":"#d98a9e","t":[["2 L",12.9],["5 L",23.9]],"r":"Amaciante Orquídea","f":"fotos/amaciante-orquidea.jpg"},
+{"id":"amaciante-brisa","n":"Brisa da Manhã","c":"Roupas","d":"galao","k":"#7fb0bf","t":[["2 L",12.9],["5 L",23.9]],"r":"Amaciante Brisa","f":"fotos/amaciante-brisa.jpg"},
+{"id":"amaciante-sonho-bom","n":"Lençol de Nuvem","c":"Roupas","d":"galao","k":"#a99bc4","t":[["2 L",12.9],["5 L",23.9]],"r":"Amaciante Sonho Bom","f":"fotos/amaciante-sonho-bom.jpg"},
+{"id":"amaciante-petalas","n":"Jardim de Algodão","c":"Roupas","d":"galao","k":"#d9a066","t":[["2 L",12.9],["5 L",23.9]],"r":"Amaciante Pétalas","f":"fotos/amaciante-petalas.jpg"},
+{"id":"avarex-black","n":"Avarex Black","c":"Roupas","d":"pote","k":"#4a4f4e","t":[["1 kg",32.9]],"f":"fotos/avarex-black.jpg"},
+{"id":"avarex-roupas-brancas","n":"Avarex roupas brancas","c":"Roupas","d":"galao","k":"#b4bcbd","t":[["2 L",14.9],["5 L",25.9]],"f":"fotos/avarex-roupas-brancas.jpg"},
+{"id":"avarex-roupas-coloridas","n":"Avarex roupas coloridas","c":"Roupas","d":"galao","k":"#d98a9e","t":[["2 L",14.9],["5 L",23.9]],"f":"fotos/avarex-roupas-coloridas.jpg"},
+{"id":"base-creolina-1-20","n":"Base Creolina 1/20","c":"Limpeza geral","d":"galao","k":"#7ea98a","t":[["1 L",52.9]],"f":"fotos/base-creolina-1-20.jpg"},
+{"id":"bicarbonato","n":"Bicarbonato","c":"Cozinha","d":"pote","k":"#7fb0bf","t":[["1 kg",25.9]],"f":"fotos/bicarbonato.jpg"},
+{"id":"borrifador","n":"Borrifador","c":"Limpeza geral","d":"spray","k":"#7fb0bf","t":[["500 mL",10.9]],"f":"fotos/borrifador.jpg"},
+{"id":"borrifador-bolinha","n":"Borrifador bolinha","c":"Limpeza geral","d":"spray","k":"#7fb0bf","t":[["350 mL",7.9]],"f":"fotos/borrifador-bolinha.jpg"},
+{"id":"cheirinho-rc","n":"Cheirinho RC","c":"Casa perfumada","d":"spray","k":"#d98a9e","t":[["500 mL sem borrifador",15.9],["500 mL com borrifador",19.9],["2 L",44.9],["5 L",119.9]],"f":"fotos/cheirinho-rc.jpg"},
+{"id":"cheirinho-sampa-clean","n":"Cheirinho Sampa Clean","c":"Casa perfumada","d":"spray","k":"#d98a9e","t":[["unidade",17.9]],"f":"fotos/cheirinho-sampa-clean.jpg"},
+{"id":"cloro-gel","n":"Branco Total","c":"Banheiro","d":"galao","k":"#7ea98a","t":[["2 L",19.9],["5 L",36.9]],"r":"Cloro gel","f":"fotos/cloro-gel.jpg"},
+{"id":"cloro-liquido","n":"Cloro líquido","c":"Banheiro","d":"galao","k":"#7fb0bf","t":[["2 L",17.9],["5 L",30.9]],"f":"fotos/cloro-liquido.jpg"},
+{"id":"desinfetante","n":"Casa Serena","c":"Banheiro","d":"galao","k":"#a99bc4","t":[["2 L",7.9],["5 L",16.9]],"r":"Desinfetante","f":"fotos/desinfetante.jpg"},
+{"id":"detergente-neutro","n":"Louça Leve","c":"Cozinha","d":"galao","k":"#d9c08a","t":[["2 L",13.9],["5 L",25.9]],"r":"Detergente Neutro","f":"fotos/detergente-neutro.jpg"},
+{"id":"detergente-maca","n":"Maçã do Pomar","c":"Cozinha","d":"galao","k":"#c9584f","t":[["2 L",13.9],["5 L",25.9]],"r":"Detergente Maçã","f":"fotos/detergente-maca.jpg"},
+{"id":"detergente-clear","n":"Cristalino","c":"Cozinha","d":"galao","k":"#b4bcbd","t":[["2 L",13.9]],"r":"Detergente Clear","f":"fotos/detergente-clear.jpg"},
+{"id":"difusor-de-palitos-fyora","n":"Difusor de palitos Fyora","c":"Casa perfumada","d":"spray","k":"#a99bc4","t":[["unidade",30.9]],"f":"fotos/difusor-de-palitos-fyora.jpg"},
+{"id":"glicerina","n":"Glicerina","c":"Limpeza geral","d":"galao","k":"#7ea98a","t":[["500 mL",14.9]],"f":"fotos/glicerina.jpg"},
+{"id":"home-spray-fyora","n":"Home Spray Fyora","c":"Casa perfumada","d":"spray","k":"#d98a9e","t":[["unidade",25.9]],"f":"fotos/home-spray-fyora.jpg"},
+{"id":"imunizelar","n":"Imunizelar","c":"Limpeza geral","d":"galao","k":"#7ea98a","t":[["1 L",25.9]],"f":"fotos/imunizelar.jpg"},
+{"id":"lava-chassi","n":"Lava Chassi","c":"Carro","d":"galao","k":"#4f7f95","t":[["2 L",19.9],["5 L",36.9]],"f":"fotos/lava-chassi.jpg"},
+{"id":"lavanda-gel","n":"Lavanda Gel","c":"Banheiro","d":"galao","k":"#d98a9e","t":[["2 L",20.9],["5 L",37.9]],"f":"fotos/lavanda-gel.jpg"},
+{"id":"limpa-carpete","n":"Limpa Carpete","c":"Pisos","d":"galao","k":"#d9a066","t":[["2 L",14.9],["5 L",26.9]],"f":"fotos/limpa-carpete.jpg"},
+{"id":"limpa-pedra","n":"Limpa Pedra","c":"Pisos","d":"galao","k":"#8a6f5c","t":[["2 L",19.9],["5 L",36.9]],"f":"fotos/limpa-pedra.jpg"},
+{"id":"limpa-vidro","n":"Limpa Vidro","c":"Limpeza geral","d":"spray","k":"#7fb0bf","t":[["1 L",15.9],["5 L",33.9]],"f":"fotos/limpa-vidro.jpg"},
+{"id":"limpador-perfumado-base-1-25","n":"Limpador perfumado base 1/25","c":"Casa perfumada","d":"spray","k":"#a99bc4","t":[["1 L",33.9]],"f":"fotos/limpador-perfumado-base-1-25.jpg"},
+{"id":"lustra-movel","n":"Lustra Móvel","c":"Limpeza geral","d":"galao","k":"#d9a066","t":[["500 mL",11.9]],"f":"fotos/lustra-movel.jpg"},
+{"id":"maridao","n":"Maridão","c":"Limpeza geral","d":"galao","k":"#d9a066","t":[["2 L",14.9],["5 L",25.9]],"f":"fotos/maridao.jpg"},
+{"id":"multiuso","n":"Toque de Luz","c":"Limpeza geral","d":"galao","k":"#7fb0bf","t":[["2 L",14.9],["5 L",28.9]],"r":"Multiuso","f":"fotos/multiuso.jpg"},
+{"id":"oleo-fyora-tipo-coala","n":"Óleo Fyora tipo Coala","c":"Casa perfumada","d":"spray","k":"#a99bc4","t":[["unidade",10.9]],"f":"fotos/oleo-fyora-tipo-coala.jpg"},
+{"id":"optimos-limpa-piso","n":"Optimos Limpa Piso","c":"Pisos","d":"galao","k":"#7fb0bf","t":[["2 L",14.9],["5 L",25.9]],"f":"fotos/optimos-limpa-piso.jpg"},
+{"id":"pasta-de-brilho-no-saquinho","n":"Pasta de brilho no saquinho","c":"Cozinha","d":"pote","k":"#d98a9e","t":[["500 g",9.9]],"f":"fotos/pasta-de-brilho-no-saquinho.jpg"},
+{"id":"pasta-de-brilho-no-potinho","n":"Pasta de brilho no potinho","c":"Cozinha","d":"pote","k":"#d98a9e","t":[["500 g",12.9]],"f":"fotos/pasta-de-brilho-no-potinho.jpg"},
+{"id":"pasta-magica","n":"Pasta mágica","c":"Cozinha","d":"pote","k":"#d98a9e","t":[["500 g",25.9]],"f":"fotos/pasta-magica.jpg"},
+{"id":"percarbonato","n":"Percarbonato","c":"Roupas","d":"pote","k":"#a8425c","t":[["450 g",19.9],["1 kg",32.9]],"f":"fotos/percarbonato.jpg"},
+{"id":"pereirao","n":"Pereirão","c":"Cozinha","d":"galao","k":"#d9a066","t":[["2 L",24.9],["5 L",52.9]],"r":"Limpa forno","f":"fotos/pereirao.jpg"},
+{"id":"pinho-gel","n":"Bosque de Pinho","c":"Banheiro","d":"galao","k":"#7ea98a","t":[["2 L",19.9],["5 L",36.9]],"r":"Pinho Gel","f":"fotos/pinho-gel.jpg"},
+{"id":"porcelanatech","n":"Porcelanatech","c":"Pisos","d":"galao","k":"#7fb0bf","t":[["2 L",25.9],["5 L",52.9]],"f":"fotos/porcelanatech.jpg"},
+{"id":"querosene-cremosa","n":"Brilho de Lavanda","c":"Limpeza geral","d":"galao","k":"#7ea98a","t":[["1 L",21.9]],"r":"Querosene cremosa","f":"fotos/querosene-cremosa.jpg"},
+{"id":"removedor-zenlimp","n":"Removedor Zenlimp","c":"Limpeza geral","d":"galao","k":"#d9a066","t":[["1 L",12.9]],"f":"fotos/removedor-zenlimp.jpg"},
+{"id":"ricardao","n":"Ricardão","c":"Limpeza geral","d":"galao","k":"#d9a066","t":[["2 L",15.9],["5 L",26.9]],"f":"fotos/ricardao.jpg"},
+{"id":"sabao-alcalino","n":"Sabão alcalino","c":"Limpeza geral","d":"galao","k":"#7ea98a","t":[["1 L",22.9]],"f":"fotos/sabao-alcalino.jpg"},
+{"id":"sabao-de-querosene","n":"Azul Profundo","c":"Limpeza geral","d":"galao","k":"#7ea98a","t":[["1 L",19.9],["2 L",33.9],["5 L",52.9]],"r":"Sabão de querosene","f":"fotos/sabao-de-querosene.jpg"},
+{"id":"sabao-em-pedra-caseiro","n":"Sabão em pedra caseiro","c":"Cozinha","d":"barra","k":"#7ea98a","t":[["unidade",5.9]],"f":"fotos/sabao-em-pedra-caseiro.jpg"},
+{"id":"sabao-liquido-azul","n":"Azul Sereno","c":"Roupas","d":"galao","k":"#7fb0bf","t":[["2 L",17.9],["5 L",31.9]],"r":"Sabão líquido Azul","f":"fotos/sabao-liquido-azul.jpg"},
+{"id":"sabao-liquido-coco","n":"Coco & Linho","c":"Roupas","d":"galao","k":"#b4bcbd","t":[["2 L",17.9],["5 L",31.9]],"r":"Sabão líquido Coco","f":"fotos/sabao-liquido-coco.jpg"},
+{"id":"sabao-liquido-verde","n":"Verde Campo","c":"Roupas","d":"galao","k":"#7ea98a","t":[["2 L",17.9],["5 L",31.9]],"r":"Sabão líquido Verde","f":"fotos/sabao-liquido-verde.jpg"},
+{"id":"sabonete-liquido","n":"Sabonete líquido","c":"Banheiro","d":"galao","k":"#d98a9e","t":[["2 L",20.9],["5 L",37.9]],"f":"fotos/sabonete-liquido.jpg"},
+{"id":"shampoo-para-carro","n":"Shampoo para carro","c":"Carro","d":"galao","k":"#4f7f95","t":[["2 L",20.9],["5 L",37.9]],"f":"fotos/shampoo-para-carro.jpg"},
+{"id":"silicone","n":"Silicone","c":"Carro","d":"pote","k":"#4a4f4e","t":[["500 g",15.9],["3,600 kg",59.9]],"f":"fotos/silicone.jpg"},
+{"id":"soda-em-escamas","n":"Soda em escamas","c":"Limpeza geral","d":"pote","k":"#b4bcbd","t":[["unidade",33.9]],"f":"fotos/soda-em-escamas.jpg"},
+{"id":"super-desinfetante","n":"Super Desinfetante","c":"Banheiro","d":"galao","k":"#7ea98a","t":[["1 L",13.9],["5 L",42.9]],"f":"fotos/super-desinfetante.jpg"},
+{"id":"tira-manchas","n":"Tira Manchas","c":"Roupas","d":"pote","k":"#a8425c","t":[["450 g",24.9]],"f":"fotos/tira-manchas.jpg"},
+{"id":"balde-colorido","n":"Balde colorido","c":"Vassouras e acessórios","d":"balde","k":"#d98a9e","t":[["15 L",29.9]],"f":"fotos/balde-colorido.jpg"},
+{"id":"limpa-azulejo","n":"Limpa Azulejo","c":"Vassouras e acessórios","d":"rodo","k":"#7fb0bf","t":[["sem cabo",10.9],["com cabo",14.9],["grande",27.9]],"f":"fotos/limpa-azulejo.jpg"},
+{"id":"limpa-vidro-com-cabo","n":"Limpa Vidro com cabo","c":"Vassouras e acessórios","d":"rodo","k":"#7fb0bf","t":[["unidade",16.9]],"f":"fotos/limpa-vidro-com-cabo.jpg"},
+{"id":"pa","n":"Pá","c":"Vassouras e acessórios","d":"pa","k":"#7fb0bf","t":[["unidade",10.9]],"f":"fotos/pa.jpg"},
+{"id":"rodo-simples","n":"Rodo simples","c":"Vassouras e acessórios","d":"rodo","k":"#7fb0bf","t":[["pequeno",11.9],["médio",13.9],["grande",16.9]],"f":"fotos/rodo-simples.jpg"},
+{"id":"tapete-macarrao","n":"Tapete macarrão","c":"Vassouras e acessórios","d":"tapete","k":"#a99bc4","t":[["unidade",31.9]],"f":"fotos/tapete-macarrao.jpg"},
+{"id":"vassoura-capa-baby","n":"Vassoura Capa Baby","c":"Vassouras e acessórios","d":"vassoura","k":"#7fb0bf","t":[["unidade",18.9]],"f":"fotos/vassoura-capa-baby.jpg"},
+{"id":"vassoura-canto","n":"Vassoura Canto","c":"Vassouras e acessórios","d":"vassoura","k":"#7fb0bf","t":[["unidade",17.9]],"f":"fotos/vassoura-canto.jpg"},
+{"id":"vassoura-de-pelo-sintetico","n":"Vassoura de pelo sintético","c":"Vassouras e acessórios","d":"vassoura","k":"#7fb0bf","t":[["unidade",18.9]],"f":"fotos/vassoura-de-pelo-sintetico.jpg"},
+{"id":"vassoura-esfregao","n":"Vassoura Esfregão","c":"Vassouras e acessórios","d":"vassoura","k":"#7fb0bf","t":[["unidade",17.9]],"f":"fotos/vassoura-esfregao.jpg"},
+{"id":"vassoura-fiory-com-cabo","n":"Vassoura Fiory com cabo","c":"Vassouras e acessórios","d":"vassoura","k":"#7fb0bf","t":[["unidade",19.9]],"f":"fotos/vassoura-fiory-com-cabo.jpg"},
+{"id":"vassoura-iris-com-cabo","n":"Vassoura Íris com cabo","c":"Vassouras e acessórios","d":"vassoura","k":"#7fb0bf","t":[["unidade",13.9]],"f":"fotos/vassoura-iris-com-cabo.jpg"},
+{"id":"vassoura-mimada","n":"Vassoura Mimada","c":"Vassouras e acessórios","d":"vassoura","k":"#7fb0bf","t":[["unidade",23.9]],"f":"fotos/vassoura-mimada.jpg"},
+{"id":"vassoura-novica","n":"Vassoura Noviça","c":"Vassouras e acessórios","d":"vassoura","k":"#7fb0bf","t":[["unidade",16.9]],"f":"fotos/vassoura-novica.jpg"},
+{"id":"vassoura-varre-tudo","n":"Vassoura Varre Tudo","c":"Vassouras e acessórios","d":"vassoura","k":"#7fb0bf","t":[["unidade",20.9]],"f":"fotos/vassoura-varre-tudo.jpg"},
+{"id":"super-pinho","n":"Pinho Silvestre","r":"Limpador perfumado Super Pinho","c":"Casa perfumada","d":"galao","k":"#7ea98a","t":[["2 L",0]],"em":1,"f":"fotos/super-pinho.jpg"},
+{"id":"casa-e-perfume","n":"Jasmim da Tarde","r":"Limpador perfumado Casa e Perfume","c":"Casa perfumada","d":"galao","k":"#7ea98a","t":[["2 L",0]],"em":1,"f":"fotos/casa-e-perfume.jpg"},
+{"id":"verao","n":"Noite de Verão","r":"Limpador perfumado Verão","c":"Casa perfumada","d":"galao","k":"#7ea98a","t":[["2 L",0]],"em":1,"f":"fotos/verao.jpg"},
+{"id":"limpador-sonho-bom","n":"Doce Repouso","r":"Limpador perfumado Sonho Bom","c":"Casa perfumada","d":"galao","k":"#7ea98a","t":[["5 L",0]],"em":1,"f":"fotos/limpador-sonho-bom.jpg"},
+{"id":"aromatizador-orquidea","n":"Orquídea Real","r":"Super Aromatizador Orquídea Negra","c":"Casa perfumada","d":"galao","k":"#7ea98a","t":[["1 L",0]],"em":1,"f":"fotos/aromatizador-orquidea.jpg"},
+{"id":"aromatizador-cha","n":"Jardim de Chá","r":"Super Aromatizador Chá Branco","c":"Casa perfumada","d":"galao","k":"#7ea98a","t":[["1 L",0]],"em":1,"f":"fotos/aromatizador-cha.jpg"}
+];
+const CATS=["Roupas","Banheiro","Cozinha","Pisos","Casa perfumada","Limpeza geral","Carro","Vassouras e acessórios"];
+const $=i=>document.getElementById(i),R=v=>"R$ "+v.toFixed(2).replace(".",","),E=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
+const SEM=["domingo","segunda","terça","quarta","quinta","sexta","sábado"];
+const IT={};P.forEach(p=>p.t.forEach(([n,v],i)=>IT[p.id+"_"+i]={p,n,v}));
+const des=(t,c)=>{const r='<rect x="18" y="58" width="40" height="22" rx="3" fill="#fff"/><circle cx="38" cy="69" r="6" fill="'+c+'"/>';return({
+galao:`<path d="M14 38q0-12 12-12h28q10 0 10 12v46q0 8-8 8H22q-8 0-8-8z" fill="${c}"/><path d="M42 34h14v16H42z" fill="#fff" opacity=".45"/><rect x="24" y="12" width="18" height="14" rx="3" fill="#0f3d3a"/>`+r,
+spray:`<path d="M22 46q0-8 8-12v-8h16v8q8 4 8 12v38q0 8-8 8H30q-8 0-8-8z" fill="${c}"/><path d="M24 10h30v10H44v8H32v-8h-8l-6 8z" fill="#0f3d3a"/>`+r,
+pote:`<rect x="14" y="36" width="48" height="52" rx="8" fill="${c}"/><rect x="11" y="24" width="54" height="15" rx="5" fill="#0f3d3a"/>`+r,
+barra:`<path d="M10 56l14-14h42v28L54 84H10z" fill="${c}"/><path d="M10 56h44v28M54 56l12-14" fill="none" stroke="#fff" stroke-width="3"/>`,
+vassoura:`<rect x="35" y="2" width="6" height="52" rx="3" fill="#b9793a"/><path d="M24 52h28l6 12H18z" fill="${c}"/><path d="M18 64h40l4 28H14z" fill="#ffd21f"/><path d="M26 68v22M38 68v22M50 68v22" stroke="#c98a00" stroke-width="2"/>`,
+rodo:`<rect x="35" y="2" width="6" height="72" rx="3" fill="#b9793a"/><rect x="10" y="72" width="56" height="11" rx="3" fill="${c}"/><rect x="10" y="83" width="56" height="6" fill="#0f3d3a"/>`,
+pa:`<rect x="34" y="4" width="8" height="44" rx="4" fill="#0f3d3a"/><path d="M18 46h40l8 44H10z" fill="${c}"/>`,
+balde:`<path d="M14 40q24-46 48 0" fill="none" stroke="#0f3d3a" stroke-width="4"/><path d="M10 40h56l-7 50H17z" fill="${c}"/><rect x="8" y="36" width="60" height="9" rx="4" fill="#fff" opacity=".55"/>`,
+tapete:`<rect x="6" y="26" width="64" height="50" rx="8" fill="${c}"/><path d="M14 38h48M14 51h48M14 64h48" stroke="#fff" stroke-width="5" stroke-dasharray="3 6" stroke-linecap="round"/>`
+})[t]};
+
+let S={c:{},d:{},dia:"",v:"loja",ped:null},cat="Todos";
+const K="jclimpeza1";
+const salva=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const sub=()=>Object.entries(S.c).reduce((a,[k,q])=>a+IT[k].v*q,0),qtd=()=>Object.values(S.c).reduce((a,q)=>a+q,0);
+const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const passo=k=>`<div class="st" data-k="${k}">${IT[k].p.esg||IT[k].p.em?`<b>${IT[k].p.em?"Em breve":"Esgotado"}</b>`:`<button type="button" class="me" data-d="-1" aria-label="Tirar um ${E(IT[k].p.n)} ${E(IT[k].n)}">−</button><output>${S.c[k]||0}</output><button type="button" data-d="1" aria-label="Adicionar um ${E(IT[k].p.n)} ${E(IT[k].n)}">+</button>`}</div>`;
+function lista(){const q=norm($("busca").value.trim());let h="";
+ CATS.forEach(c=>{if(cat!=="Todos"&&cat!==c&&!q)return;const ps=P.filter(p=>p.c===c&&norm(p.n+" "+(p.r||"")+" "+c).includes(q));if(!ps.length)return;
+ h+=`<h2>${c}</h2><div class="gr">`+ps.map(p=>`<article class="p${p.f?" cf":""}${p.t.some((_,i)=>S.c[p.id+"_"+i])?" on":""}">${p.f?`<button type="button" class="ft" data-z="${p.id}" aria-label="Ampliar foto: ${E(p.n)}"><img src="${E(p.f)}" alt="" loading="lazy"></button>`:`<div class="ft"><svg viewBox="0 0 76 94" aria-hidden="true">${des(p.d,p.k)}</svg></div>`}<div><h3>${E(p.n)}</h3>${p.r?`<span class="rl">${E(p.r)}</span>`:""}${p.t.map(([n,v],i)=>`<div class="t"><div><small>${E(n)}</small>${p.em?"":`<b>${R(v)}</b>`}</div>${passo(p.id+"_"+i)}</div>`).join("")}</div></article>`).join("")+"</div>"});
+ $("lista").innerHTML=h||"<h2>Nada encontrado</h2><p>Tente outro nome, ou peça pelo WhatsApp do Júlio.</p>"}
+function cats(){$("cats").innerHTML=["Todos",...CATS].map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cat}">${c}</button>`).join("")}
+function barra(){const n=qtd();$("bq").textContent=n?n+(n>1?" itens":" item")+", sem a entrega":"Carrinho vazio";$("bt").textContent=R(sub());$("ir").disabled=!n}
+function datas(){const o=[],a=new Date();for(let i=1;o.length<6&&i<30;i++){const d=new Date(a.getFullYear(),a.getMonth(),a.getDate()+i);if(!CFG.dias.includes(d.getDay()))continue;if(a<new Date(d.getFullYear(),d.getMonth(),d.getDate()-1,CFG.corte))o.push(d)}return o.map(d=>SEM[d.getDay()]+", "+String(d.getDate()).padStart(2,"0")+"/"+String(d.getMonth()+1).padStart(2,"0"))}
+function carrinho(){$("itens").innerHTML=Object.keys(S.c).map(k=>`<div class="it"><div><b>${E(IT[k].p.n)}</b><small>${IT[k].p.r?E(IT[k].p.r)+", ":""}${E(IT[k].n)}, ${R(IT[k].v)}</small></div>${passo(k)}</div>`).join("");
+ $("soma").innerHTML=`<div class="so"><span>Produtos</span><span>${R(sub())}</span></div><div class="so"><span>Entrega</span><span>${R(CFG.taxa)}</span></div><div class="so to"><span>Total</span><span>${R(sub()+CFG.taxa)}</span></div>`;
+ const ds=datas();if(!ds.includes(S.dia))S.dia="";$("dias").innerHTML=ds.map(d=>`<button type="button" data-dia="${d}" aria-pressed="${d===S.dia}">${d}</button>`).join("")}
+function ver(v,rola=true){S.v=v;for(const i of["loja","pedido","pix"])$(i).hidden=i!==v;$("topo").hidden=$("como").hidden=v!=="loja";$("bar").hidden=v!=="loja";
+ if(v==="loja")lista();if(v==="pedido")carrinho();if(v==="pix")mostraPix();barra();salva();if(rola)scrollTo(0,0)}
+const tlv=(i,v)=>i+String(v.length).padStart(2,"0")+v;
+function pix(valor,id){let s=tlv("00","01")+tlv("26",tlv("00","br.gov.bcb.pix")+tlv("01",CFG.pixChave))+tlv("52","0000")+tlv("53","986")+tlv("54",valor.toFixed(2))+tlv("58","BR")+tlv("59",CFG.pixNome)+tlv("60",CFG.pixCidade)+tlv("62",tlv("05",id))+"6304";
+ let c=65535;for(const ch of s){c^=ch.charCodeAt()<<8;for(let i=0;i<8;i++)c=(c&32768?(c<<1)^4129:c<<1)&65535}return s+c.toString(16).toUpperCase().padStart(4,"0")}
+function mostraPix(){const p=S.ped,cod=pix(p.total,p.id);$("pv").textContent=R(p.total);$("cod").textContent=cod;$("msg").textContent=p.txt;
+ $("zap").href="https://wa.me/"+CFG.zap+"?text="+encodeURIComponent(p.txt);
+ if(window.qrcode){const q=qrcode(0,"M");q.addData(cod);q.make();$("qr").innerHTML=q.createSvgTag({cellSize:4,margin:4,scalable:true});$("qr").hidden=false}else $("qr").hidden=true}
+function muda(e){const b=e.target.closest("[data-d]");if(!b)return;const k=b.parentNode.dataset.k,n=Math.max(0,(S.c[k]||0)+ +b.dataset.d);if(n)S.c[k]=n;else delete S.c[k];salva();barra();
+ if(S.v==="pedido"){if(!qtd())return ver("loja");carrinho();const x=document.querySelector(`#itens [data-k="${k}"] [data-d="${b.dataset.d}"]`);x&&x.focus()}
+ else{b.parentNode.querySelector("output").textContent=n;const a=b.closest(".p");a.classList.toggle("on",[...a.querySelectorAll("output")].some(o=>+o.textContent))}}
+$("itens").onclick=muda;$("lista").onclick=e=>{const z=e.target.closest("[data-z]");if(!z)return muda(e);const p=P.find(x=>x.id===z.dataset.z);$("zi").src=p.f;$("zi").alt=p.n;$("zoom").showModal()};$("zf").onclick=()=>$("zoom").close();$("zoom").onclick=e=>{if(e.target===$("zoom"))$("zoom").close()};
+$("busca").oninput=lista;
+$("cats").onclick=e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;$("busca").value="";document.querySelectorAll("#cats button").forEach(x=>x.setAttribute("aria-pressed",x===b));lista();$("loja").scrollIntoView()};
+$("comprar").onclick=()=>$("loja").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});$("ir").onclick=()=>ver("pedido");$("volta").onclick=()=>ver("loja");$("edita").onclick=()=>ver("pedido");
+$("dias").onclick=e=>{const b=e.target.closest("button");if(!b)return;S.dia=b.dataset.dia;$("err").textContent="";salva();document.querySelectorAll("#dias button").forEach(x=>x.setAttribute("aria-pressed",x===b))};
+const campos=["nome","fone","cond","casa","obs"];
+campos.forEach(i=>$(i).oninput=()=>{S.d[i]=$(i).value;salva()});
+$("f").onsubmit=e=>{e.preventDefault();const d=S.d,g=i=>(d[i]||"").trim();const ok=datas().includes(S.dia);
+ const er=!ok?["dias","Escolha o dia da entrega."]:!g("nome")?["nome","Escreva seu nome."]:g("fone").replace(/\D/g,"").length<10?["fone","Escreva seu WhatsApp com DDD."]:!g("cond")?["cond","Escreva o nome do condomínio."]:!g("casa")?["casa","Escreva a casa, ou bloco e apartamento."]:null;
+ $("err").textContent=er?er[1]:"";if(er){if(er[0]==="dias"){carrinho();$("dias").scrollIntoView({block:"center"})}else $(er[0]).focus();return}
+ const id="LIMP"+Math.random().toString(36).slice(2,7).toUpperCase().padEnd(5,"0"),total=Math.round((sub()+CFG.taxa)*100)/100;
+ const txt=`Olá, Júlio! Pedido ${id} da Alvora\n\n`+Object.entries(S.c).map(([k,q])=>`${q}x ${IT[k].p.n}${IT[k].p.r?" / "+IT[k].p.r:""} (${IT[k].n}): ${R(IT[k].v*q)}`).join("\n")+`\n\nProdutos: ${R(sub())}\nEntrega: ${R(CFG.taxa)}\nTotal no Pix: ${R(total)}\n\nEntrega: ${S.dia}\nNome: ${g("nome")}\nWhatsApp: ${g("fone")}\nCondomínio: ${g("cond")}\nCasa/apto: ${g("casa")}`+(g("obs")?`\nObs.: ${g("obs")}`:"")+"\n\nVou enviar o comprovante aqui.";
+ S.ped={id,total,txt,em:Date.now()};ver("pix")};
+const copia=(b,t)=>{const o=b.textContent;navigator.clipboard.writeText(t).then(()=>b.textContent="Copiado",()=>b.textContent="Segure o texto para copiar").finally(()=>setTimeout(()=>b.textContent=o,2500))};
+$("cp").onclick=e=>copia(e.target,$("cod").textContent);$("cm").onclick=e=>copia(e.target,S.ped.txt);
+$("novo").onclick=()=>{S.c={};S.ped=null;S.dia="";ver("loja")};
+$("taxaTxt").textContent=R(CFG.taxa);$("num").textContent="WhatsApp do Júlio: (11) 95990-4249";
+function inicia(h){let s=h&&h.c?h:null;if(!s)try{s=JSON.parse(localStorage.getItem(K))}catch(e){}
+ if(s&&s.c)S={...S,...s,c:Object.fromEntries(Object.entries(s.c).filter(([k])=>IT[k]&&!IT[k].p.esg&&!IT[k].p.em))};
+ campos.forEach(i=>$(i).value=S.d[i]||"");if(S.v==="pix"&&!(S.ped&&Date.now()-S.ped.em<72e5))S.v="loja";if(S.v==="pedido"&&!qtd())S.v="loja";cats();ver(S.v,false)}
+const hot=window.claude?.hot;hot?.snapshot?.(()=>S);inicia(hot?.data);hot?.ready?.(d=>d&&d.c&&inicia(d));
+}
+</script>
+</body>
+</html>
